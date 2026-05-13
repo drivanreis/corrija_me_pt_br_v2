@@ -1,0 +1,222 @@
+.corrija-me-pt-br-hidden {
+  display: none !important;
+}
+
+.corrija-me-pt-br-menu {
+  position: fixed;
+  z-index: 2147483646;
+  width: auto;
+  max-height: min(40vh, 260px);
+  overflow: auto;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  box-shadow: none;
+  backdrop-filter: blur(14px);
+  font-family: "Noto Sans", "Segoe UI", sans-serif;
+  color: #1f2937;
+}
+
+.corrija-me-pt-br-menu-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+  align-items: flex-start;
+}
+
+.corrija-me-pt-br-menu-card {
+  display: inline-flex;
+  flex: 0 0 auto;
+  width: fit-content;
+  max-width: min(100%, 280px);
+  border: 1px solid rgba(15, 23, 42, 0.16);
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.98);
+  padding: 5px 8px;
+  box-shadow: 0 8px 18px rgba(15, 23, 42, 0.12);
+}
+
+.corrija-me-pt-br-menu-card-active {
+  border-color: rgba(15, 23, 42, 0.3);
+  box-shadow: 0 0 0 2px rgba(15, 23, 42, 0.08);
+}
+
+.corrija-me-pt-br-menu-card-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.corrija-me-pt-br-menu-card-compact .corrija-me-pt-br-menu-card-top {
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 4px;
+}
+
+.corrija-me-pt-br-menu-controls {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: nowrap;
+}
+
+.corrija-me-pt-br-menu-control {
+  flex: 0 0 auto;
+  border: 1px solid #2882E8;
+  border-radius: 999px;
+  min-width: 28px;
+  height: 28px;
+  padding: 0 7px;
+  cursor: pointer;
+  font: 800 11px/1 "Noto Sans", "Segoe UI", sans-serif;
+  background: #2882E8;
+  color: #fff;
+}
+
+.corrija-me-pt-br-menu-confidence {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  letter-spacing: 0.01em;
+  white-space: nowrap;
+}
+
+.corrija-me-pt-br-menu-control:hover:not(:disabled) {
+  filter: brightness(1.06);
+}
+
+.corrija-me-pt-br-menu-control:disabled {
+  cursor: default;
+  opacity: 1;
+}
+
+.corrija-me-pt-br-menu-suggestion {
+  flex: 0 1 auto;
+  min-width: 0;
+  border: 0;
+  background: transparent;
+  color: #111827;
+  text-align: left;
+  padding: 0 2px;
+  font: 700 13px/1.25 "Noto Sans", "Segoe UI", sans-serif;
+  cursor: pointer;
+  white-space: nowrap;
+  overflow: visible;
+  text-overflow: clip;
+}
+
+.corrija-me-pt-br-menu-suggestion:hover {
+  color: #0f766e;
+}
+
+.corrija-me-pt-br-menu-suggestion:disabled {
+  cursor: default;
+  color: #64748b;
+}
+
+.corrija-me-pt-br-menu-card-compact .corrija-me-pt-br-menu-suggestion {
+  width: 100%;
+}
+
+.corrija-me-pt-br-input-overlay-host {
+  position: fixed;
+  z-index: 2147483645;
+  overflow: hidden;
+  pointer-events: none;
+  background: transparent;
+}
+
+.corrija-me-pt-br-input-overlay-content {
+  min-width: 100%;
+  min-height: 100%;
+  color: transparent;
+  caret-color: transparent;
+  overflow: hidden;
+}
+
+.corrija-me-pt-br-overlay-text {
+  color: transparent;
+}
+
+.corrija-me-pt-br-overlay-hit {
+  display: inline;
+  border: 0;
+  padding: 0;
+  margin: 0;
+  background: transparent;
+  color: transparent;
+  cursor: pointer;
+  pointer-events: auto;
+  text-decoration: underline wavy #dc2626;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 3px;
+  font: inherit;
+  letter-spacing: inherit;
+  line-height: inherit;
+}
+
+.corrija-me-pt-br-overlay-hit:hover {
+  text-decoration-color: #b91c1c;
+}
+
+::highlight(corrija-me-pt-br-issue) {
+  background-color: rgba(254, 226, 226, 0.55);
+  text-decoration: underline wavy #dc2626;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 3px;
+}
+
+.corrija-me-pt-br-docs-hint {
+  position: fixed;
+  top: 16px;
+  right: 16px;
+  z-index: 2147483646;
+  width: min(360px, calc(100vw - 32px));
+  padding: 16px;
+  border-radius: 18px;
+  border: 1px solid rgba(15, 23, 42, 0.08);
+  background: rgba(255, 252, 246, 0.98);
+  box-shadow: 0 18px 45px rgba(15, 23, 42, 0.18);
+  backdrop-filter: blur(18px);
+  font-family: "Noto Sans", "Segoe UI", sans-serif;
+  color: #1f2937;
+}
+
+.corrija-me-pt-br-docs-hint-title {
+  font-size: 16px;
+  font-weight: 800;
+  line-height: 1.2;
+  margin-bottom: 8px;
+  color: #0f766e;
+}
+
+.corrija-me-pt-br-docs-hint-text {
+  font-size: 13px;
+  line-height: 1.5;
+  color: #475569;
+  margin-top: 6px;
+}
+
+.corrija-me-pt-br-docs-hint-actions {
+  margin-top: 12px;
+  display: flex;
+  justify-content: flex-end;
+}
+
+.corrija-me-pt-br-docs-hint-button {
+  border: 0;
+  border-radius: 999px;
+  background: linear-gradient(135deg, #0f766e 0%, #155e75 100%);
+  color: #fff;
+  padding: 10px 14px;
+  font: 700 13px/1 "Noto Sans", "Segoe UI", sans-serif;
+  cursor: pointer;
+}
+
+@media (max-width: 900px) {
+  .corrija-me-pt-br-menu {
+    width: min(100vw - 24px, 520px);
+    max-height: min(44vh, 380px);
+  }
+}

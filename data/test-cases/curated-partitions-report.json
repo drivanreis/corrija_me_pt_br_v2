@@ -1,0 +1,2916 @@
+{
+  "generated_at": "2026-04-20T01:09:54.654Z",
+  "curated_total": 2924,
+  "know_total": 2314,
+  "proof_total": 610,
+  "proof_ratio": 0.2086,
+  "total_family_keys": 602,
+  "proof_family_keys": 602,
+  "know_family_keys": 123,
+  "uncovered_families_in_proof": [],
+  "coverage_ok": true,
+  "proof_coverage_by_family": [
+    {
+      "family": "category:contexto",
+      "count": 294
+    },
+    {
+      "family": "error_count:2",
+      "count": 270
+    },
+    {
+      "family": "error_count:1",
+      "count": 230
+    },
+    {
+      "family": "difficulty:2",
+      "count": 229
+    },
+    {
+      "family": "phenomenon:homofonos",
+      "count": 210
+    },
+    {
+      "family": "category:homofonos",
+      "count": 209
+    },
+    {
+      "family": "difficulty:4",
+      "count": 179
+    },
+    {
+      "family": "phenomenon:ortografia",
+      "count": 140
+    },
+    {
+      "family": "phenomenon:contexto",
+      "count": 111
+    },
+    {
+      "family": "phenomenon:concordancia_verbal",
+      "count": 106
+    },
+    {
+      "family": "phenomenon:acentuacao",
+      "count": 96
+    },
+    {
+      "family": "difficulty:3",
+      "count": 93
+    },
+    {
+      "family": "difficulty:5",
+      "count": 90
+    },
+    {
+      "family": "error_count:3",
+      "count": 88
+    },
+    {
+      "family": "phenomenon:crase",
+      "count": 76
+    },
+    {
+      "family": "phenomenon:pontuacao",
+      "count": 60
+    },
+    {
+      "family": "phenomenon:regencia",
+      "count": 49
+    },
+    {
+      "family": "phenomenon:colocacao_pronominal",
+      "count": 46
+    },
+    {
+      "family": "category:texto tecnico",
+      "count": 33
+    },
+    {
+      "family": "category:ortografia",
+      "count": 31
+    },
+    {
+      "family": "phenomenon:anuncios",
+      "count": 26
+    },
+    {
+      "family": "category:anuncios",
+      "count": 25
+    },
+    {
+      "family": "phenomenon:texto tecnico",
+      "count": 24
+    },
+    {
+      "family": "phenomenon:hifen",
+      "count": 22
+    },
+    {
+      "family": "phenomenon:texto_tecnico",
+      "count": 22
+    },
+    {
+      "family": "error_count:4",
+      "count": 20
+    },
+    {
+      "family": "phenomenon:concordancia_nominal",
+      "count": 19
+    },
+    {
+      "family": "diff:o=>a",
+      "count": 14
+    },
+    {
+      "family": "category:hifen",
+      "count": 13
+    },
+    {
+      "family": "diff:mais=>mas",
+      "count": 12
+    },
+    {
+      "family": "diff:que=>porque",
+      "count": 12
+    },
+    {
+      "family": "diff:mau=>mal",
+      "count": 10
+    },
+    {
+      "family": "difficulty:6",
+      "count": 10
+    },
+    {
+      "family": "diff:mal=>mau",
+      "count": 9
+    },
+    {
+      "family": "difficulty:1",
+      "count": 9
+    },
+    {
+      "family": "diff:houveram=>houve",
+      "count": 8
+    },
+    {
+      "family": "diff:porque=>que",
+      "count": 8
+    },
+    {
+      "family": "diff:-=>a",
+      "count": 7
+    },
+    {
+      "family": "diff:foi=>foram",
+      "count": 7
+    },
+    {
+      "family": "diff:nao=>senao",
+      "count": 7
+    },
+    {
+      "family": "diff:secao=>sessao",
+      "count": 7
+    },
+    {
+      "family": "phenomenon:numero_moeda",
+      "count": 7
+    },
+    {
+      "family": "diff:a=>ha",
+      "count": 6
+    },
+    {
+      "family": "diff:aonde=>onde",
+      "count": 6
+    },
+    {
+      "family": "diff:mas=>mais",
+      "count": 6
+    },
+    {
+      "family": "diff:onde=>aonde",
+      "count": 6
+    },
+    {
+      "family": "diff:,=>;",
+      "count": 5
+    },
+    {
+      "family": "diff:conserto=>concerto",
+      "count": 5
+    },
+    {
+      "family": "diff:haviam=>havia",
+      "count": 5
+    },
+    {
+      "family": "diff:sessao=>secao",
+      "count": 5
+    },
+    {
+      "family": "category:acentuacao",
+      "count": 4
+    },
+    {
+      "family": "diff:afim=>fim",
+      "count": 4
+    },
+    {
+      "family": "diff:ao=>em",
+      "count": 4
+    },
+    {
+      "family": "diff:censo=>senso",
+      "count": 4
+    },
+    {
+      "family": "diff:ele=>vejo",
+      "count": 4
+    },
+    {
+      "family": "diff:inves=>vez",
+      "count": 4
+    },
+    {
+      "family": "diff:mim=>eu",
+      "count": 4
+    },
+    {
+      "family": "diff:pra=>para",
+      "count": 4
+    },
+    {
+      "family": "diff:vejo=>o",
+      "count": 4
+    },
+    {
+      "family": "diff:vende=>vendem",
+      "count": 4
+    },
+    {
+      "family": "diff:a=>em",
+      "count": 3
+    },
+    {
+      "family": "diff:a=>o",
+      "count": 3
+    },
+    {
+      "family": "diff:agente=>gente",
+      "count": 3
+    },
+    {
+      "family": "diff:chegaram=>chegou",
+      "count": 3
+    },
+    {
+      "family": "diff:concerto=>conserto",
+      "count": 3
+    },
+    {
+      "family": "diff:deploy=>implantacao",
+      "count": 3
+    },
+    {
+      "family": "diff:faziam=>fazia",
+      "count": 3
+    },
+    {
+      "family": "diff:forao=>foram",
+      "count": 3
+    },
+    {
+      "family": "diff:me=>-",
+      "count": 3
+    },
+    {
+      "family": "diff:no=>ao",
+      "count": 3
+    },
+    {
+      "family": "diff:o=>ao",
+      "count": 3
+    },
+    {
+      "family": "diff:o=>os",
+      "count": 3
+    },
+    {
+      "family": "diff:onde=>que",
+      "count": 3
+    },
+    {
+      "family": "diff:porisso=>isso",
+      "count": 3
+    },
+    {
+      "family": "diff:que=>a",
+      "count": 3
+    },
+    {
+      "family": "diff:sao=>e",
+      "count": 3
+    },
+    {
+      "family": "diff:tras=>traz",
+      "count": 3
+    },
+    {
+      "family": "diff:a=>para",
+      "count": 2
+    },
+    {
+      "family": "diff:acento=>assento",
+      "count": 2
+    },
+    {
+      "family": "diff:acerca=>cerca",
+      "count": 2
+    },
+    {
+      "family": "diff:anexo=>anexas",
+      "count": 2
+    },
+    {
+      "family": "diff:atoa=>toa",
+      "count": 2
+    },
+    {
+      "family": "diff:atraz=>atras",
+      "count": 2
+    },
+    {
+      "family": "diff:cerca=>acerca",
+      "count": 2
+    },
+    {
+      "family": "diff:cessao=>sessao",
+      "count": 2
+    },
+    {
+      "family": "diff:coletado=>coletados",
+      "count": 2
+    },
+    {
+      "family": "diff:comprimento=>cumprimento",
+      "count": 2
+    },
+    {
+      "family": "diff:coser=>cozer",
+      "count": 2
+    },
+    {
+      "family": "diff:cozer=>coser",
+      "count": 2
+    },
+    {
+      "family": "diff:descriminar=>discriminar",
+      "count": 2
+    },
+    {
+      "family": "diff:deve=>devem",
+      "count": 2
+    },
+    {
+      "family": "diff:discriminar=>descriminar",
+      "count": 2
+    },
+    {
+      "family": "diff:eles=>os",
+      "count": 2
+    },
+    {
+      "family": "diff:em=>a",
+      "count": 2
+    },
+    {
+      "family": "diff:empresta=>me",
+      "count": 2
+    },
+    {
+      "family": "diff:fazem=>faz",
+      "count": 2
+    },
+    {
+      "family": "diff:fomos=>foi",
+      "count": 2
+    },
+    {
+      "family": "diff:foram=>foi",
+      "count": 2
+    },
+    {
+      "family": "diff:infligiu=>infringiu",
+      "count": 2
+    },
+    {
+      "family": "diff:mais=>demais",
+      "count": 2
+    },
+    {
+      "family": "diff:meia=>meio",
+      "count": 2
+    },
+    {
+      "family": "diff:melhor=>melhores",
+      "count": 2
+    },
+    {
+      "family": "diff:menas=>menos",
+      "count": 2
+    },
+    {
+      "family": "diff:o=>do",
+      "count": 2
+    },
+    {
+      "family": "diff:os=>dos",
+      "count": 2
+    },
+    {
+      "family": "diff:pra=>a",
+      "count": 2
+    },
+    {
+      "family": "diff:proibido=>proibida",
+      "count": 2
+    },
+    {
+      "family": "diff:que=>de",
+      "count": 2
+    },
+    {
+      "family": "diff:secao=>cessao",
+      "count": 2
+    },
+    {
+      "family": "diff:segue=>seguem",
+      "count": 2
+    },
+    {
+      "family": "diff:senao=>nao",
+      "count": 2
+    },
+    {
+      "family": "diff:senso=>censo",
+      "count": 2
+    },
+    {
+      "family": "diff:tachar=>taxar",
+      "count": 2
+    },
+    {
+      "family": "diff:taxar=>tachar",
+      "count": 2
+    },
+    {
+      "family": "diff:te=>o",
+      "count": 2
+    },
+    {
+      "family": "diff:traz=>atras",
+      "count": 2
+    },
+    {
+      "family": "diff:traz=>tras",
+      "count": 2
+    },
+    {
+      "family": "diff:traz=>trazer",
+      "count": 2
+    },
+    {
+      "family": "diff:vamos=>vai",
+      "count": 2
+    },
+    {
+      "family": "phenomenon:tempo_data_horario",
+      "count": 2
+    },
+    {
+      "family": "category:pontuacao",
+      "count": 1
+    },
+    {
+      "family": "diff:-=>se",
+      "count": 1
+    },
+    {
+      "family": "diff:,=>:",
+      "count": 1
+    },
+    {
+      "family": "diff:,=>e",
+      "count": 1
+    },
+    {
+      "family": "diff:,=>futuros",
+      "count": 1
+    },
+    {
+      "family": "diff:,=>isso",
+      "count": 1
+    },
+    {
+      "family": "diff:,=>mas",
+      "count": 1
+    },
+    {
+      "family": "diff:,=>por",
+      "count": 1
+    },
+    {
+      "family": "diff:,=>precisao",
+      "count": 1
+    },
+    {
+      "family": "diff:2km=>km",
+      "count": 1
+    },
+    {
+      "family": "diff:a=>as",
+      "count": 1
+    },
+    {
+      "family": "diff:a=>na",
+      "count": 1
+    },
+    {
+      "family": "diff:a=>por",
+      "count": 1
+    },
+    {
+      "family": "diff:acender=>ascender",
+      "count": 1
+    },
+    {
+      "family": "diff:acentos=>assentos",
+      "count": 1
+    },
+    {
+      "family": "diff:acessiveis=>superacessiveis",
+      "count": 1
+    },
+    {
+      "family": "diff:afim=>a",
+      "count": 1
+    },
+    {
+      "family": "diff:agi=>age",
+      "count": 1
+    },
+    {
+      "family": "diff:ajuda=>ajudam",
+      "count": 1
+    },
+    {
+      "family": "diff:ajuda=>autoajuda",
+      "count": 1
+    },
+    {
+      "family": "diff:ajudar=>ajudarei",
+      "count": 1
+    },
+    {
+      "family": "diff:alertas=>alerta",
+      "count": 1
+    },
+    {
+      "family": "diff:alugam=>aluga",
+      "count": 1
+    },
+    {
+      "family": "diff:analisou=>analisaram",
+      "count": 1
+    },
+    {
+      "family": "diff:ancioso=>ansioso",
+      "count": 1
+    },
+    {
+      "family": "diff:anexo=>anexos",
+      "count": 1
+    },
+    {
+      "family": "diff:animados=>animado",
+      "count": 1
+    },
+    {
+      "family": "diff:ano=>anos",
+      "count": 1
+    },
+    {
+      "family": "diff:antes=>rapido",
+      "count": 1
+    },
+    {
+      "family": "diff:ao=>a",
+      "count": 1
+    },
+    {
+      "family": "diff:ao=>de",
+      "count": 1
+    },
+    {
+      "family": "diff:ao=>o",
+      "count": 1
+    },
+    {
+      "family": "diff:aprecar=>apressar",
+      "count": 1
+    },
+    {
+      "family": "diff:aprendizado=>atencao",
+      "count": 1
+    },
+    {
+      "family": "diff:apresa=>apressa",
+      "count": 1
+    },
+    {
+      "family": "diff:apresentaram=>se",
+      "count": 1
+    },
+    {
+      "family": "diff:apresento=>apresentou",
+      "count": 1
+    },
+    {
+      "family": "diff:apressar=>aprecar",
+      "count": 1
+    },
+    {
+      "family": "diff:aprovados=>aprovada",
+      "count": 1
+    },
+    {
+      "family": "diff:aproveita=>aproveite",
+      "count": 1
+    },
+    {
+      "family": "diff:arquivado=>arquivadas",
+      "count": 1
+    },
+    {
+      "family": "diff:as=>das",
+      "count": 1
+    },
+    {
+      "family": "diff:ascender=>acender",
+      "count": 1
+    },
+    {
+      "family": "diff:asougue=>acougue",
+      "count": 1
+    },
+    {
+      "family": "diff:assento=>acento",
+      "count": 1
+    },
+    {
+      "family": "diff:assento=>assino",
+      "count": 1
+    },
+    {
+      "family": "diff:assinar=>assinatura",
+      "count": 1
+    },
+    {
+      "family": "diff:assister=>assistir",
+      "count": 1
+    },
+    {
+      "family": "diff:assiti=>assisti",
+      "count": 1
+    },
+    {
+      "family": "diff:asssim=>assim",
+      "count": 1
+    },
+    {
+      "family": "diff:atento=>atentos",
+      "count": 1
+    },
+    {
+      "family": "diff:atrasados=>atrasado",
+      "count": 1
+    },
+    {
+      "family": "diff:atrassado=>atrasado",
+      "count": 1
+    },
+    {
+      "family": "diff:atrazo=>atraso",
+      "count": 1
+    },
+    {
+      "family": "diff:aumento=>diminuicao",
+      "count": 1
+    },
+    {
+      "family": "diff:avia=>havia",
+      "count": 1
+    },
+    {
+      "family": "diff:aviam=>haviam",
+      "count": 1
+    },
+    {
+      "family": "diff:baixa=>baixas",
+      "count": 1
+    },
+    {
+      "family": "diff:baixo=>baixos",
+      "count": 1
+    },
+    {
+      "family": "diff:baixo=>embaixo",
+      "count": 1
+    },
+    {
+      "family": "diff:barulhenta=>silenciosa",
+      "count": 1
+    },
+    {
+      "family": "diff:bastam=>basta",
+      "count": 1
+    },
+    {
+      "family": "diff:bastante=>bastantes",
+      "count": 1
+    },
+    {
+      "family": "diff:bastantes=>bastante",
+      "count": 1
+    },
+    {
+      "family": "diff:bateram=>se",
+      "count": 1
+    },
+    {
+      "family": "diff:beneficiente=>benefico",
+      "count": 1
+    },
+    {
+      "family": "diff:beringela=>berinjela",
+      "count": 1
+    },
+    {
+      "family": "diff:bucho=>buxo",
+      "count": 1
+    },
+    {
+      "family": "diff:bucho=>cacho",
+      "count": 1
+    },
+    {
+      "family": "diff:bug=>falha",
+      "count": 1
+    },
+    {
+      "family": "diff:busca=>buscam",
+      "count": 1
+    },
+    {
+      "family": "diff:buxo=>bucho",
+      "count": 1
+    },
+    {
+      "family": "diff:cabo=>conclua",
+      "count": 1
+    },
+    {
+      "family": "diff:cacado=>cassado",
+      "count": 1
+    },
+    {
+      "family": "diff:cacar=>cassar",
+      "count": 1
+    },
+    {
+      "family": "diff:caiu=>cairam",
+      "count": 1
+    },
+    {
+      "family": "diff:calmo=>impaciente",
+      "count": 1
+    },
+    {
+      "family": "diff:caminharam=>caminhou",
+      "count": 1
+    },
+    {
+      "family": "diff:cansado=>cansados",
+      "count": 1
+    },
+    {
+      "family": "diff:capacidade=>falta",
+      "count": 1
+    },
+    {
+      "family": "diff:cassar=>cacar",
+      "count": 1
+    },
+    {
+      "family": "diff:cavaleiro=>cavalheiro",
+      "count": 1
+    },
+    {
+      "family": "diff:cela=>sela",
+      "count": 1
+    },
+    {
+      "family": "diff:centrado=>preocupado",
+      "count": 1
+    },
+    {
+      "family": "diff:cerrar=>serrar",
+      "count": 1
+    },
+    {
+      "family": "diff:cessao=>secao",
+      "count": 1
+    },
+    {
+      "family": "diff:cessor=>cessou",
+      "count": 1
+    },
+    {
+      "family": "diff:chale=>xale",
+      "count": 1
+    },
+    {
+      "family": "diff:chego=>chegado",
+      "count": 1
+    },
+    {
+      "family": "diff:cheque=>xeque",
+      "count": 1
+    },
+    {
+      "family": "diff:chuva=>chuvas",
+      "count": 1
+    },
+    {
+      "family": "diff:cidadoes=>cidadaos",
+      "count": 1
+    },
+    {
+      "family": "diff:ciente=>cientes",
+      "count": 1
+    },
+    {
+      "family": "diff:cinto=>sinto",
+      "count": 1
+    },
+    {
+      "family": "diff:civel=>civico",
+      "count": 1
+    },
+    {
+      "family": "diff:claras=>clara",
+      "count": 1
+    },
+    {
+      "family": "diff:com=>fim",
+      "count": 1
+    },
+    {
+      "family": "diff:comemos=>comeu",
+      "count": 1
+    },
+    {
+      "family": "diff:compareceram=>compareceu",
+      "count": 1
+    },
+    {
+      "family": "diff:comprado=>comprados",
+      "count": 1
+    },
+    {
+      "family": "diff:comprimentar=>cumprimentar",
+      "count": 1
+    },
+    {
+      "family": "diff:comprou=>compramos",
+      "count": 1
+    },
+    {
+      "family": "diff:concelho=>conselho",
+      "count": 1
+    },
+    {
+      "family": "diff:concelhos=>conselhos",
+      "count": 1
+    },
+    {
+      "family": "diff:concerar=>consertar",
+      "count": 1
+    },
+    {
+      "family": "diff:concerta=>conserto",
+      "count": 1
+    },
+    {
+      "family": "diff:concertar=>consertar",
+      "count": 1
+    },
+    {
+      "family": "diff:concerto=>show",
+      "count": 1
+    },
+    {
+      "family": "diff:concertou=>conserto",
+      "count": 1
+    },
+    {
+      "family": "diff:concetrar=>concentrar",
+      "count": 1
+    },
+    {
+      "family": "diff:concilio=>concerto",
+      "count": 1
+    },
+    {
+      "family": "diff:concilio=>conserto",
+      "count": 1
+    },
+    {
+      "family": "diff:confuza=>confusa",
+      "count": 1
+    },
+    {
+      "family": "diff:confuzao=>confusao",
+      "count": 1
+    },
+    {
+      "family": "diff:consserto=>conserto",
+      "count": 1
+    },
+    {
+      "family": "diff:conta=>contar",
+      "count": 1
+    },
+    {
+      "family": "diff:contrastava=>combinava",
+      "count": 1
+    },
+    {
+      "family": "diff:corrigido=>corrigida",
+      "count": 1
+    },
+    {
+      "family": "diff:cozeu=>coseu",
+      "count": 1
+    },
+    {
+      "family": "diff:cultural=>culturais",
+      "count": 1
+    },
+    {
+      "family": "diff:cumprimento=>comprimento",
+      "count": 1
+    },
+    {
+      "family": "diff:da=>a",
+      "count": 1
+    },
+    {
+      "family": "diff:da=>de",
+      "count": 1
+    },
+    {
+      "family": "diff:de=>a",
+      "count": 1
+    },
+    {
+      "family": "diff:de=>ao",
+      "count": 1
+    },
+    {
+      "family": "diff:de=>aos",
+      "count": 1
+    },
+    {
+      "family": "diff:debug=>depuracao",
+      "count": 1
+    },
+    {
+      "family": "diff:decidiram=>decidiu",
+      "count": 1
+    },
+    {
+      "family": "diff:dedicacao=>teimosia",
+      "count": 1
+    },
+    {
+      "family": "diff:deferir=>atender",
+      "count": 1
+    },
+    {
+      "family": "diff:dele=>ele",
+      "count": 1
+    },
+    {
+      "family": "diff:delicioso=>deliciosa",
+      "count": 1
+    },
+    {
+      "family": "diff:demaziado=>demasiadamente",
+      "count": 1
+    },
+    {
+      "family": "diff:denovo=>novo",
+      "count": 1
+    },
+    {
+      "family": "diff:deployment=>implantacao",
+      "count": 1
+    },
+    {
+      "family": "diff:desabroche=>transforme",
+      "count": 1
+    },
+    {
+      "family": "diff:descancar=>descansar",
+      "count": 1
+    },
+    {
+      "family": "diff:descepcionante=>decepcionante",
+      "count": 1
+    },
+    {
+      "family": "diff:descricao=>discricao",
+      "count": 1
+    },
+    {
+      "family": "diff:descriminacao=>discriminacao",
+      "count": 1
+    },
+    {
+      "family": "diff:descriminar=>discricionar",
+      "count": 1
+    },
+    {
+      "family": "diff:desinteressados=>interessados",
+      "count": 1
+    },
+    {
+      "family": "diff:desistiram=>desistiu",
+      "count": 1
+    },
+    {
+      "family": "diff:despensa=>dispensa",
+      "count": 1
+    },
+    {
+      "family": "diff:despeza=>despesa",
+      "count": 1
+    },
+    {
+      "family": "diff:dessconto=>desconto",
+      "count": 1
+    },
+    {
+      "family": "diff:deveis=>deve",
+      "count": 1
+    },
+    {
+      "family": "diff:devem=>deve",
+      "count": 1
+    },
+    {
+      "family": "diff:devia=>deviam",
+      "count": 1
+    },
+    {
+      "family": "diff:diferir=>deferir",
+      "count": 1
+    },
+    {
+      "family": "diff:diga=>me",
+      "count": 1
+    },
+    {
+      "family": "diff:discernir=>distinguir",
+      "count": 1
+    },
+    {
+      "family": "diff:discrecionaria=>discricionaria",
+      "count": 1
+    },
+    {
+      "family": "diff:discriminatoria=>discricionaria",
+      "count": 1
+    },
+    {
+      "family": "diff:discucao=>discussao",
+      "count": 1
+    },
+    {
+      "family": "diff:discuti=>discute",
+      "count": 1
+    },
+    {
+      "family": "diff:dispensa=>adota",
+      "count": 1
+    },
+    {
+      "family": "diff:dispensa=>despensa",
+      "count": 1
+    },
+    {
+      "family": "diff:disposta=>dispostas",
+      "count": 1
+    },
+    {
+      "family": "diff:disse=>dissera",
+      "count": 1
+    },
+    {
+      "family": "diff:distante=>distantes",
+      "count": 1
+    },
+    {
+      "family": "diff:distrato=>distratado",
+      "count": 1
+    },
+    {
+      "family": "diff:do=>ao",
+      "count": 1
+    },
+    {
+      "family": "diff:do=>o",
+      "count": 1
+    },
+    {
+      "family": "diff:do=>pelo",
+      "count": 1
+    },
+    {
+      "family": "diff:doados=>doada",
+      "count": 1
+    },
+    {
+      "family": "diff:documento=>documentos",
+      "count": 1
+    },
+    {
+      "family": "diff:doente=>doentes",
+      "count": 1
+    },
+    {
+      "family": "diff:e=>mas",
+      "count": 1
+    },
+    {
+      "family": "diff:e=>parabeniza",
+      "count": 1
+    },
+    {
+      "family": "diff:e=>sao",
+      "count": 1
+    },
+    {
+      "family": "diff:ecosistemas=>ecossistemas",
+      "count": 1
+    },
+    {
+      "family": "diff:eficases=>eficazes",
+      "count": 1
+    },
+    {
+      "family": "diff:ela=>vi",
+      "count": 1
+    },
+    {
+      "family": "diff:ele=>,",
+      "count": 1
+    },
+    {
+      "family": "diff:ele=>eles",
+      "count": 1
+    },
+    {
+      "family": "diff:ele=>lhe",
+      "count": 1
+    },
+    {
+      "family": "diff:ele=>para",
+      "count": 1
+    },
+    {
+      "family": "diff:ele=>vi",
+      "count": 1
+    },
+    {
+      "family": "diff:em=>ao",
+      "count": 1
+    },
+    {
+      "family": "diff:em=>implicou",
+      "count": 1
+    },
+    {
+      "family": "diff:em=>para",
+      "count": 1
+    },
+    {
+      "family": "diff:embora=>pois",
+      "count": 1
+    },
+    {
+      "family": "diff:eminente=>iminente",
+      "count": 1
+    },
+    {
+      "family": "diff:empeza=>empresa",
+      "count": 1
+    },
+    {
+      "family": "diff:emprestar=>pedir",
+      "count": 1
+    },
+    {
+      "family": "diff:encomoda=>incomoda",
+      "count": 1
+    },
+    {
+      "family": "diff:encontro=>reuniao",
+      "count": 1
+    },
+    {
+      "family": "diff:engaja=>engajam",
+      "count": 1
+    },
+    {
+      "family": "diff:enteressada=>interessada",
+      "count": 1
+    },
+    {
+      "family": "diff:entregue=>entregues",
+      "count": 1
+    },
+    {
+      "family": "diff:entreti=>entretive",
+      "count": 1
+    },
+    {
+      "family": "diff:enviam=>enviem",
+      "count": 1
+    },
+    {
+      "family": "diff:equipa=>equipe",
+      "count": 1
+    },
+    {
+      "family": "diff:equipo=>equipe",
+      "count": 1
+    },
+    {
+      "family": "diff:era=>eram",
+      "count": 1
+    },
+    {
+      "family": "diff:escessivos=>excessivos",
+      "count": 1
+    },
+    {
+      "family": "diff:escola=>autoescola",
+      "count": 1
+    },
+    {
+      "family": "diff:espia=>espiar",
+      "count": 1
+    },
+    {
+      "family": "diff:essenciais=>essencial",
+      "count": 1
+    },
+    {
+      "family": "diff:estada=>estadia",
+      "count": 1
+    },
+    {
+      "family": "diff:estadia=>estada",
+      "count": 1
+    },
+    {
+      "family": "diff:estais=>esta",
+      "count": 1
+    },
+    {
+      "family": "diff:estarem=>estar",
+      "count": 1
+    },
+    {
+      "family": "diff:estatico=>extatico",
+      "count": 1
+    },
+    {
+      "family": "diff:esteja=>estejam",
+      "count": 1
+    },
+    {
+      "family": "diff:esteje=>esteja",
+      "count": 1
+    },
+    {
+      "family": "diff:estejem=>estejam",
+      "count": 1
+    },
+    {
+      "family": "diff:estivessem=>estavam",
+      "count": 1
+    },
+    {
+      "family": "diff:estragado=>estragada",
+      "count": 1
+    },
+    {
+      "family": "diff:estrategica=>estrategia",
+      "count": 1
+    },
+    {
+      "family": "diff:estrato=>extrato",
+      "count": 1
+    },
+    {
+      "family": "diff:estrutura=>infraestrutura",
+      "count": 1
+    },
+    {
+      "family": "diff:estuda=>estudam",
+      "count": 1
+    },
+    {
+      "family": "diff:estudou=>estudaram",
+      "count": 1
+    },
+    {
+      "family": "diff:eu=>inclusive",
+      "count": 1
+    },
+    {
+      "family": "diff:eu=>mim",
+      "count": 1
+    },
+    {
+      "family": "diff:eu=>que",
+      "count": 1
+    },
+    {
+      "family": "diff:excessao=>excecao",
+      "count": 1
+    },
+    {
+      "family": "diff:execelente=>excelente",
+      "count": 1
+    },
+    {
+      "family": "diff:exelente=>excelente",
+      "count": 1
+    },
+    {
+      "family": "diff:exige=>exigem",
+      "count": 1
+    },
+    {
+      "family": "diff:expancoes=>expansoes",
+      "count": 1
+    },
+    {
+      "family": "diff:expectador=>espectador",
+      "count": 1
+    },
+    {
+      "family": "diff:expectivas=>expectativas",
+      "count": 1
+    },
+    {
+      "family": "diff:extatico=>estatico",
+      "count": 1
+    },
+    {
+      "family": "diff:extratar=>extrair",
+      "count": 1
+    },
+    {
+      "family": "diff:extrato=>estrato",
+      "count": 1
+    },
+    {
+      "family": "diff:extrovertida=>introvertida",
+      "count": 1
+    },
+    {
+      "family": "diff:faca=>facas",
+      "count": 1
+    },
+    {
+      "family": "diff:faco=>faz",
+      "count": 1
+    },
+    {
+      "family": "diff:faltaram=>faltou",
+      "count": 1
+    },
+    {
+      "family": "diff:farao=>faz",
+      "count": 1
+    },
+    {
+      "family": "diff:fasso=>faco",
+      "count": 1
+    },
+    {
+      "family": "diff:faz=>faca",
+      "count": 1
+    },
+    {
+      "family": "diff:faz=>fazem",
+      "count": 1
+    },
+    {
+      "family": "diff:faz=>ha",
+      "count": 1
+    },
+    {
+      "family": "diff:fazia=>faz",
+      "count": 1
+    },
+    {
+      "family": "diff:feito=>feita",
+      "count": 1
+    },
+    {
+      "family": "diff:fez=>cometeu",
+      "count": 1
+    },
+    {
+      "family": "diff:fez=>fiz",
+      "count": 1
+    },
+    {
+      "family": "diff:fim=>afins",
+      "count": 1
+    },
+    {
+      "family": "diff:final=>semifinal",
+      "count": 1
+    },
+    {
+      "family": "diff:flagrante=>fragrante",
+      "count": 1
+    },
+    {
+      "family": "diff:fluir=>fruir",
+      "count": 1
+    },
+    {
+      "family": "diff:foi=>fui",
+      "count": 1
+    },
+    {
+      "family": "diff:fragrante=>flagrante",
+      "count": 1
+    },
+    {
+      "family": "diff:fruta=>frutas",
+      "count": 1
+    },
+    {
+      "family": "diff:fuzivel=>fusivel",
+      "count": 1
+    },
+    {
+      "family": "diff:gosta=>gostam",
+      "count": 1
+    },
+    {
+      "family": "diff:gostam=>gosta",
+      "count": 1
+    },
+    {
+      "family": "diff:grande=>grandes",
+      "count": 1
+    },
+    {
+      "family": "diff:ha=>a",
+      "count": 1
+    },
+    {
+      "family": "diff:ha=>com",
+      "count": 1
+    },
+    {
+      "family": "diff:hajam=>haja",
+      "count": 1
+    },
+    {
+      "family": "diff:haver=>ver",
+      "count": 1
+    },
+    {
+      "family": "diff:havera=>ha",
+      "count": 1
+    },
+    {
+      "family": "diff:haverao=>havera",
+      "count": 1
+    },
+    {
+      "family": "diff:hera=>era",
+      "count": 1
+    },
+    {
+      "family": "diff:hora=>ora",
+      "count": 1
+    },
+    {
+      "family": "diff:houve=>ouve",
+      "count": 1
+    },
+    {
+      "family": "diff:hubo=>houve",
+      "count": 1
+    },
+    {
+      "family": "diff:idial=>ideal",
+      "count": 1
+    },
+    {
+      "family": "diff:imergir=>emergir",
+      "count": 1
+    },
+    {
+      "family": "diff:imergiu=>emergiu",
+      "count": 1
+    },
+    {
+      "family": "diff:imigrantes=>emigrantes",
+      "count": 1
+    },
+    {
+      "family": "diff:iminente=>eminente",
+      "count": 1
+    },
+    {
+      "family": "diff:iminente=>prestes",
+      "count": 1
+    },
+    {
+      "family": "diff:implementado=>implementados",
+      "count": 1
+    },
+    {
+      "family": "diff:importa=>importam",
+      "count": 1
+    },
+    {
+      "family": "diff:imprimir=>imprimi",
+      "count": 1
+    },
+    {
+      "family": "diff:incidir=>incorrer",
+      "count": 1
+    },
+    {
+      "family": "diff:incipiente=>insipiente",
+      "count": 1
+    },
+    {
+      "family": "diff:inclusive=>eu",
+      "count": 1
+    },
+    {
+      "family": "diff:infligir=>infringir",
+      "count": 1
+    },
+    {
+      "family": "diff:infligiram=>infringiram",
+      "count": 1
+    },
+    {
+      "family": "diff:infringindo=>infligindo",
+      "count": 1
+    },
+    {
+      "family": "diff:infringir=>infligir",
+      "count": 1
+    },
+    {
+      "family": "diff:iniciada=>iniciado",
+      "count": 1
+    },
+    {
+      "family": "diff:iniciamos=>iniciados",
+      "count": 1
+    },
+    {
+      "family": "diff:inicio=>iniciou",
+      "count": 1
+    },
+    {
+      "family": "diff:inisio=>inicio",
+      "count": 1
+    },
+    {
+      "family": "diff:insipiente=>incipiente",
+      "count": 1
+    },
+    {
+      "family": "diff:insuficiente=>insuficientes",
+      "count": 1
+    },
+    {
+      "family": "diff:internete=>internet",
+      "count": 1
+    },
+    {
+      "family": "diff:intervi=>intervim",
+      "count": 1
+    },
+    {
+      "family": "diff:interviu=>interveio",
+      "count": 1
+    },
+    {
+      "family": "diff:janta=>jantar",
+      "count": 1
+    },
+    {
+      "family": "diff:jogou=>jogaram",
+      "count": 1
+    },
+    {
+      "family": "diff:kit=>quites",
+      "count": 1
+    },
+    {
+      "family": "diff:lhe=>a",
+      "count": 1
+    },
+    {
+      "family": "diff:lhe=>o",
+      "count": 1
+    },
+    {
+      "family": "diff:lhes=>os",
+      "count": 1
+    },
+    {
+      "family": "diff:loguin=>login",
+      "count": 1
+    },
+    {
+      "family": "diff:loja=>sobreloja",
+      "count": 1
+    },
+    {
+      "family": "diff:mais=>demasia",
+      "count": 1
+    },
+    {
+      "family": "diff:mandado=>mandato",
+      "count": 1
+    },
+    {
+      "family": "diff:mandato=>mandado",
+      "count": 1
+    },
+    {
+      "family": "diff:manter=>mantiver",
+      "count": 1
+    },
+    {
+      "family": "diff:manteram=>mantiveram",
+      "count": 1
+    },
+    {
+      "family": "diff:mao=>maos",
+      "count": 1
+    },
+    {
+      "family": "diff:mau=>bom",
+      "count": 1
+    },
+    {
+      "family": "diff:meio=>meia",
+      "count": 1
+    },
+    {
+      "family": "diff:meios=>meio",
+      "count": 1
+    },
+    {
+      "family": "diff:melhorou=>melhoraram",
+      "count": 1
+    },
+    {
+      "family": "diff:menino=>meninos",
+      "count": 1
+    },
+    {
+      "family": "diff:mesmo=>elas",
+      "count": 1
+    },
+    {
+      "family": "diff:mesmo=>ele",
+      "count": 1
+    },
+    {
+      "family": "diff:mesmo=>este",
+      "count": 1
+    },
+    {
+      "family": "diff:mesmo=>mesma",
+      "count": 1
+    },
+    {
+      "family": "diff:mesmo=>se",
+      "count": 1
+    },
+    {
+      "family": "diff:mesmo=>via",
+      "count": 1
+    },
+    {
+      "family": "diff:mesmos=>revisarem",
+      "count": 1
+    },
+    {
+      "family": "diff:minimo=>maximo",
+      "count": 1
+    },
+    {
+      "family": "diff:mostra=>mostram",
+      "count": 1
+    },
+    {
+      "family": "diff:mudansa=>mudanca",
+      "count": 1
+    },
+    {
+      "family": "diff:mutado=>multado",
+      "count": 1
+    },
+    {
+      "family": "diff:na=>a",
+      "count": 1
+    },
+    {
+      "family": "diff:necessario=>necessaria",
+      "count": 1
+    },
+    {
+      "family": "diff:nivel=>relacao",
+      "count": 1
+    },
+    {
+      "family": "diff:nivel=>termos",
+      "count": 1
+    },
+    {
+      "family": "diff:nois=>nos",
+      "count": 1
+    },
+    {
+      "family": "diff:novas=>seminovas",
+      "count": 1
+    },
+    {
+      "family": "diff:novo=>novos",
+      "count": 1
+    },
+    {
+      "family": "diff:novo=>projeto",
+      "count": 1
+    },
+    {
+      "family": "diff:o=>-",
+      "count": 1
+    },
+    {
+      "family": "diff:o=>;",
+      "count": 1
+    },
+    {
+      "family": "diff:o=>ele",
+      "count": 1
+    },
+    {
+      "family": "diff:obrigada=>obrigado",
+      "count": 1
+    },
+    {
+      "family": "diff:obrigado=>obrigada",
+      "count": 1
+    },
+    {
+      "family": "diff:obteve=>obtiveram",
+      "count": 1
+    },
+    {
+      "family": "diff:onde=>quais",
+      "count": 1
+    },
+    {
+      "family": "diff:os=>aos",
+      "count": 1
+    },
+    {
+      "family": "diff:ouvida=>ouvidas",
+      "count": 1
+    },
+    {
+      "family": "diff:paga=>pagamos",
+      "count": 1
+    },
+    {
+      "family": "diff:para=>-",
+      "count": 1
+    },
+    {
+      "family": "diff:parabenizar=>lo",
+      "count": 1
+    },
+    {
+      "family": "diff:participante=>participantes",
+      "count": 1
+    },
+    {
+      "family": "diff:passo=>paco",
+      "count": 1
+    },
+    {
+      "family": "diff:pediram=>pediu",
+      "count": 1
+    },
+    {
+      "family": "diff:perca=>perda",
+      "count": 1
+    },
+    {
+      "family": "diff:performou=>teve",
+      "count": 1
+    },
+    {
+      "family": "diff:perserveranca=>perseveranca",
+      "count": 1
+    },
+    {
+      "family": "diff:pessa=>peca",
+      "count": 1
+    },
+    {
+      "family": "diff:plebe=>povo",
+      "count": 1
+    },
+    {
+      "family": "diff:poblema=>problema",
+      "count": 1
+    },
+    {
+      "family": "diff:pocos=>poucos",
+      "count": 1
+    },
+    {
+      "family": "diff:politica=>geopolitica",
+      "count": 1
+    },
+    {
+      "family": "diff:por=>,",
+      "count": 1
+    },
+    {
+      "family": "diff:por=>?",
+      "count": 1
+    },
+    {
+      "family": "diff:porisso=>,",
+      "count": 1
+    },
+    {
+      "family": "diff:porque=>de",
+      "count": 1
+    },
+    {
+      "family": "diff:possuia=>tinha",
+      "count": 1
+    },
+    {
+      "family": "diff:pouco=>tampouco",
+      "count": 1
+    },
+    {
+      "family": "diff:precisa=>precisam",
+      "count": 1
+    },
+    {
+      "family": "diff:precisam=>precisa",
+      "count": 1
+    },
+    {
+      "family": "diff:precizamos=>precisamos",
+      "count": 1
+    },
+    {
+      "family": "diff:prejudique=>prejudiquem",
+      "count": 1
+    },
+    {
+      "family": "diff:preoculpa=>preocupa",
+      "count": 1
+    },
+    {
+      "family": "diff:preocupa=>preocupam",
+      "count": 1
+    },
+    {
+      "family": "diff:preocuparem=>preocupar",
+      "count": 1
+    },
+    {
+      "family": "diff:preocupou=>preocuparam",
+      "count": 1
+    },
+    {
+      "family": "diff:presente=>presentes",
+      "count": 1
+    },
+    {
+      "family": "diff:presisa=>precisa",
+      "count": 1
+    },
+    {
+      "family": "diff:presizava=>precisava",
+      "count": 1
+    },
+    {
+      "family": "diff:presizo=>preciso",
+      "count": 1
+    },
+    {
+      "family": "diff:preste=>prestes",
+      "count": 1
+    },
+    {
+      "family": "diff:preucupa=>preocupa",
+      "count": 1
+    },
+    {
+      "family": "diff:prever=>prover",
+      "count": 1
+    },
+    {
+      "family": "diff:pro=>o",
+      "count": 1
+    },
+    {
+      "family": "diff:professsores=>professores",
+      "count": 1
+    },
+    {
+      "family": "diff:proibido=>a",
+      "count": 1
+    },
+    {
+      "family": "diff:proibido=>proibidos",
+      "count": 1
+    },
+    {
+      "family": "diff:projeto=>novo",
+      "count": 1
+    },
+    {
+      "family": "diff:prostrava=>prostava",
+      "count": 1
+    },
+    {
+      "family": "diff:publico=>publica",
+      "count": 1
+    },
+    {
+      "family": "diff:qual=>quais",
+      "count": 1
+    },
+    {
+      "family": "diff:qual=>que",
+      "count": 1
+    },
+    {
+      "family": "diff:qualquer=>quaisquer",
+      "count": 1
+    },
+    {
+      "family": "diff:quanto=>mais",
+      "count": 1
+    },
+    {
+      "family": "diff:que=>quem",
+      "count": 1
+    },
+    {
+      "family": "diff:quebro=>quebrou",
+      "count": 1
+    },
+    {
+      "family": "diff:questiona=>questionam",
+      "count": 1
+    },
+    {
+      "family": "diff:quite=>quites",
+      "count": 1
+    },
+    {
+      "family": "diff:quizer=>quiser",
+      "count": 1
+    },
+    {
+      "family": "diff:ratificar=>retificar",
+      "count": 1
+    },
+    {
+      "family": "diff:ratificou=>retificou",
+      "count": 1
+    },
+    {
+      "family": "diff:reaveram=>reouveram",
+      "count": 1
+    },
+    {
+      "family": "diff:recurssos=>recursos",
+      "count": 1
+    },
+    {
+      "family": "diff:refactoring=>refatoracao",
+      "count": 1
+    },
+    {
+      "family": "diff:relevante=>relevantes",
+      "count": 1
+    },
+    {
+      "family": "diff:resolve=>resolver",
+      "count": 1
+    },
+    {
+      "family": "diff:resta=>restam",
+      "count": 1
+    },
+    {
+      "family": "diff:retificar=>ratificar",
+      "count": 1
+    },
+    {
+      "family": "diff:revisarem=>mesmos",
+      "count": 1
+    },
+    {
+      "family": "diff:russa=>ruca",
+      "count": 1
+    },
+    {
+      "family": "diff:saia=>minissaia",
+      "count": 1
+    },
+    {
+      "family": "diff:saidas=>saida",
+      "count": 1
+    },
+    {
+      "family": "diff:sairam=>saiu",
+      "count": 1
+    },
+    {
+      "family": "diff:sairem=>sair",
+      "count": 1
+    },
+    {
+      "family": "diff:se=>-",
+      "count": 1
+    },
+    {
+      "family": "diff:se=>;",
+      "count": 1
+    },
+    {
+      "family": "diff:se=>me",
+      "count": 1
+    },
+    {
+      "family": "diff:se=>nos",
+      "count": 1
+    },
+    {
+      "family": "diff:se=>ouve",
+      "count": 1
+    },
+    {
+      "family": "diff:se=>solucao",
+      "count": 1
+    },
+    {
+      "family": "diff:secao=>senso",
+      "count": 1
+    },
+    {
+      "family": "diff:seccao=>secao",
+      "count": 1
+    },
+    {
+      "family": "diff:seccao=>sessao",
+      "count": 1
+    },
+    {
+      "family": "diff:segurancia=>seguranca",
+      "count": 1
+    },
+    {
+      "family": "diff:seguransa=>seguranca",
+      "count": 1
+    },
+    {
+      "family": "diff:seje=>seja",
+      "count": 1
+    },
+    {
+      "family": "diff:sela=>cela",
+      "count": 1
+    },
+    {
+      "family": "diff:sensato=>sensatos",
+      "count": 1
+    },
+    {
+      "family": "diff:serrar=>cerrar",
+      "count": 1
+    },
+    {
+      "family": "diff:servem=>sirva",
+      "count": 1
+    },
+    {
+      "family": "diff:sessao=>cessao",
+      "count": 1
+    },
+    {
+      "family": "diff:sesta=>cesta",
+      "count": 1
+    },
+    {
+      "family": "diff:sexta=>cesta",
+      "count": 1
+    },
+    {
+      "family": "diff:significativa=>significativas",
+      "count": 1
+    },
+    {
+      "family": "diff:sinto=>cinto",
+      "count": 1
+    },
+    {
+      "family": "diff:somo=>somos",
+      "count": 1
+    },
+    {
+      "family": "diff:suceco=>sucesso",
+      "count": 1
+    },
+    {
+      "family": "diff:sumiu=>sumiram",
+      "count": 1
+    },
+    {
+      "family": "diff:suponhamos=>supomos",
+      "count": 1
+    },
+    {
+      "family": "diff:surja=>surjam",
+      "count": 1
+    },
+    {
+      "family": "diff:surpreendente=>surpreendentes",
+      "count": 1
+    },
+    {
+      "family": "diff:tacha=>tachar",
+      "count": 1
+    },
+    {
+      "family": "diff:tachado=>taxado",
+      "count": 1
+    },
+    {
+      "family": "diff:tampouco=>pouco",
+      "count": 1
+    },
+    {
+      "family": "diff:tanta=>tantas",
+      "count": 1
+    },
+    {
+      "family": "diff:tanto=>portanto",
+      "count": 1
+    },
+    {
+      "family": "diff:taxada=>tachada",
+      "count": 1
+    },
+    {
+      "family": "diff:taxado=>tachado",
+      "count": 1
+    },
+    {
+      "family": "diff:taxaram=>tacharam",
+      "count": 1
+    },
+    {
+      "family": "diff:taxou=>tachou",
+      "count": 1
+    },
+    {
+      "family": "diff:te=>)",
+      "count": 1
+    },
+    {
+      "family": "diff:te=>lhe",
+      "count": 1
+    },
+    {
+      "family": "diff:te=>voce",
+      "count": 1
+    },
+    {
+      "family": "diff:teve=>houve",
+      "count": 1
+    },
+    {
+      "family": "diff:throughput=>vazao",
+      "count": 1
+    },
+    {
+      "family": "diff:ti=>voce",
+      "count": 1
+    },
+    {
+      "family": "diff:tinha=>havia",
+      "count": 1
+    },
+    {
+      "family": "diff:tiver=>estiver",
+      "count": 1
+    },
+    {
+      "family": "diff:trabalha=>trabalham",
+      "count": 1
+    },
+    {
+      "family": "diff:trafego=>trafico",
+      "count": 1
+    },
+    {
+      "family": "diff:trafico=>trafego",
+      "count": 1
+    },
+    {
+      "family": "diff:traguem=>tragam",
+      "count": 1
+    },
+    {
+      "family": "diff:tratado=>tratados",
+      "count": 1
+    },
+    {
+      "family": "diff:tratam=>trata",
+      "count": 1
+    },
+    {
+      "family": "diff:trataram=>tratou",
+      "count": 1
+    },
+    {
+      "family": "diff:tratico=>trafico",
+      "count": 1
+    },
+    {
+      "family": "diff:trouxemos=>trouxe",
+      "count": 1
+    },
+    {
+      "family": "diff:um=>uma",
+      "count": 1
+    },
+    {
+      "family": "diff:uma=>um",
+      "count": 1
+    },
+    {
+      "family": "diff:umas=>uns",
+      "count": 1
+    },
+    {
+      "family": "diff:urgente=>urgentemente",
+      "count": 1
+    },
+    {
+      "family": "diff:usam=>usem",
+      "count": 1
+    },
+    {
+      "family": "diff:vago=>vaga",
+      "count": 1
+    },
+    {
+      "family": "diff:vao=>vai",
+      "count": 1
+    },
+    {
+      "family": "diff:vc=>voce",
+      "count": 1
+    },
+    {
+      "family": "diff:ve=>veem",
+      "count": 1
+    },
+    {
+      "family": "diff:veio=>vieram",
+      "count": 1
+    },
+    {
+      "family": "diff:venhao=>venham",
+      "count": 1
+    },
+    {
+      "family": "diff:ver=>vir",
+      "count": 1
+    },
+    {
+      "family": "diff:ves=>ve",
+      "count": 1
+    },
+    {
+      "family": "diff:vez=>inves",
+      "count": 1
+    },
+    {
+      "family": "diff:vi=>o",
+      "count": 1
+    },
+    {
+      "family": "diff:viagem=>viajem",
+      "count": 1
+    },
+    {
+      "family": "diff:viem=>venham",
+      "count": 1
+    },
+    {
+      "family": "diff:vieram=>veio",
+      "count": 1
+    },
+    {
+      "family": "diff:vim=>vi",
+      "count": 1
+    },
+    {
+      "family": "diff:vim=>vir",
+      "count": 1
+    },
+    {
+      "family": "diff:vindo=>indo",
+      "count": 1
+    },
+    {
+      "family": "diff:vir=>vier",
+      "count": 1
+    },
+    {
+      "family": "diff:visto=>malvisto",
+      "count": 1
+    },
+    {
+      "family": "diff:volta=>voltar",
+      "count": 1
+    },
+    {
+      "family": "diff:xa=>cha",
+      "count": 1
+    },
+    {
+      "family": "diff:xeque=>cheque",
+      "count": 1
+    },
+    {
+      "family": "diff:xuxu=>chuchu",
+      "count": 1
+    },
+    {
+      "family": "error_count:5",
+      "count": 1
+    },
+    {
+      "family": "error_count:6",
+      "count": 1
+    }
+  ],
+  "know_coverage_by_family": [
+    {
+      "family": "error_count:1",
+      "count": 970
+    },
+    {
+      "family": "phenomenon:acentuacao",
+      "count": 954
+    },
+    {
+      "family": "error_count:2",
+      "count": 904
+    },
+    {
+      "family": "phenomenon:ortografia",
+      "count": 891
+    },
+    {
+      "family": "difficulty:2",
+      "count": 700
+    },
+    {
+      "family": "difficulty:4",
+      "count": 632
+    },
+    {
+      "family": "category:ortografia",
+      "count": 562
+    },
+    {
+      "family": "category:acentuacao",
+      "count": 559
+    },
+    {
+      "family": "difficulty:3",
+      "count": 457
+    },
+    {
+      "family": "difficulty:5",
+      "count": 434
+    },
+    {
+      "family": "category:texto tecnico",
+      "count": 393
+    },
+    {
+      "family": "category:anuncios",
+      "count": 362
+    },
+    {
+      "family": "phenomenon:anuncios",
+      "count": 361
+    },
+    {
+      "family": "phenomenon:texto tecnico",
+      "count": 350
+    },
+    {
+      "family": "phenomenon:hifen",
+      "count": 343
+    },
+    {
+      "family": "error_count:3",
+      "count": 328
+    },
+    {
+      "family": "phenomenon:texto_tecnico",
+      "count": 272
+    },
+    {
+      "family": "category:hifen",
+      "count": 271
+    },
+    {
+      "family": "phenomenon:pontuacao",
+      "count": 207
+    },
+    {
+      "family": "phenomenon:crase",
+      "count": 147
+    },
+    {
+      "family": "phenomenon:concordancia_verbal",
+      "count": 142
+    },
+    {
+      "family": "error_count:4",
+      "count": 92
+    },
+    {
+      "family": "category:contexto",
+      "count": 78
+    },
+    {
+      "family": "phenomenon:concordancia_nominal",
+      "count": 75
+    },
+    {
+      "family": "phenomenon:homofonos",
+      "count": 73
+    },
+    {
+      "family": "category:homofonos",
+      "count": 60
+    },
+    {
+      "family": "phenomenon:regencia",
+      "count": 54
+    },
+    {
+      "family": "difficulty:6",
+      "count": 53
+    },
+    {
+      "family": "phenomenon:colocacao_pronominal",
+      "count": 44
+    },
+    {
+      "family": "difficulty:1",
+      "count": 38
+    },
+    {
+      "family": "phenomenon:contexto",
+      "count": 35
+    },
+    {
+      "family": "category:pontuacao",
+      "count": 29
+    },
+    {
+      "family": "error_count:5",
+      "count": 19
+    },
+    {
+      "family": "phenomenon:tempo_data_horario",
+      "count": 11
+    },
+    {
+      "family": "diff:mau=>mal",
+      "count": 7
+    },
+    {
+      "family": "diff:aonde=>onde",
+      "count": 5
+    },
+    {
+      "family": "diff:a=>ha",
+      "count": 4
+    },
+    {
+      "family": "diff:mas=>mais",
+      "count": 4
+    },
+    {
+      "family": "diff:o=>a",
+      "count": 4
+    },
+    {
+      "family": "diff:porque=>que",
+      "count": 4
+    },
+    {
+      "family": "diff:anexo=>anexas",
+      "count": 3
+    },
+    {
+      "family": "diff:concerto=>conserto",
+      "count": 3
+    },
+    {
+      "family": "diff:fomos=>foi",
+      "count": 3
+    },
+    {
+      "family": "diff:houveram=>houve",
+      "count": 3
+    },
+    {
+      "family": "diff:mal=>mau",
+      "count": 3
+    },
+    {
+      "family": "diff:na=>a",
+      "count": 3
+    },
+    {
+      "family": "diff:no=>ao",
+      "count": 3
+    },
+    {
+      "family": "diff:o=>ao",
+      "count": 3
+    },
+    {
+      "family": "diff:onde=>aonde",
+      "count": 3
+    },
+    {
+      "family": "diff:que=>porque",
+      "count": 3
+    },
+    {
+      "family": "diff:secao=>sessao",
+      "count": 3
+    },
+    {
+      "family": "phenomenon:numero_moeda",
+      "count": 3
+    },
+    {
+      "family": "diff:agente=>gente",
+      "count": 2
+    },
+    {
+      "family": "diff:cessao=>sessao",
+      "count": 2
+    },
+    {
+      "family": "diff:conserto=>concerto",
+      "count": 2
+    },
+    {
+      "family": "diff:eminente=>iminente",
+      "count": 2
+    },
+    {
+      "family": "diff:empresta=>me",
+      "count": 2
+    },
+    {
+      "family": "diff:faziam=>fazia",
+      "count": 2
+    },
+    {
+      "family": "diff:flagrante=>fragrante",
+      "count": 2
+    },
+    {
+      "family": "diff:haver=>ver",
+      "count": 2
+    },
+    {
+      "family": "diff:haviam=>havia",
+      "count": 2
+    },
+    {
+      "family": "diff:mais=>mas",
+      "count": 2
+    },
+    {
+      "family": "diff:me=>-",
+      "count": 2
+    },
+    {
+      "family": "diff:meia=>meio",
+      "count": 2
+    },
+    {
+      "family": "diff:nao=>senao",
+      "count": 2
+    },
+    {
+      "family": "diff:o=>do",
+      "count": 2
+    },
+    {
+      "family": "diff:porisso=>isso",
+      "count": 2
+    },
+    {
+      "family": "diff:ratificar=>retificar",
+      "count": 2
+    },
+    {
+      "family": "diff:secao=>cessao",
+      "count": 2
+    },
+    {
+      "family": "diff:sessao=>secao",
+      "count": 2
+    },
+    {
+      "family": "diff:-=>a",
+      "count": 1
+    },
+    {
+      "family": "diff:a=>as",
+      "count": 1
+    },
+    {
+      "family": "diff:acerca=>cerca",
+      "count": 1
+    },
+    {
+      "family": "diff:afim=>fim",
+      "count": 1
+    },
+    {
+      "family": "diff:anexo=>anexos",
+      "count": 1
+    },
+    {
+      "family": "diff:ao=>a",
+      "count": 1
+    },
+    {
+      "family": "diff:ao=>em",
+      "count": 1
+    },
+    {
+      "family": "diff:aprecar=>apressar",
+      "count": 1
+    },
+    {
+      "family": "diff:as=>das",
+      "count": 1
+    },
+    {
+      "family": "diff:ascender=>acender",
+      "count": 1
+    },
+    {
+      "family": "diff:cela=>sela",
+      "count": 1
+    },
+    {
+      "family": "diff:censo=>senso",
+      "count": 1
+    },
+    {
+      "family": "diff:cerca=>acerca",
+      "count": 1
+    },
+    {
+      "family": "diff:cinto=>sinto",
+      "count": 1
+    },
+    {
+      "family": "diff:compareceram=>compareceu",
+      "count": 1
+    },
+    {
+      "family": "diff:comprimento=>cumprimento",
+      "count": 1
+    },
+    {
+      "family": "diff:concertar=>consertar",
+      "count": 1
+    },
+    {
+      "family": "diff:cumprimento=>comprimento",
+      "count": 1
+    },
+    {
+      "family": "diff:de=>a",
+      "count": 1
+    },
+    {
+      "family": "diff:de=>ao",
+      "count": 1
+    },
+    {
+      "family": "diff:deploy=>implantacao",
+      "count": 1
+    },
+    {
+      "family": "diff:descriminar=>discriminar",
+      "count": 1
+    },
+    {
+      "family": "diff:ele=>vejo",
+      "count": 1
+    },
+    {
+      "family": "diff:escola=>autoescola",
+      "count": 1
+    },
+    {
+      "family": "diff:eu=>mim",
+      "count": 1
+    },
+    {
+      "family": "diff:fazem=>faz",
+      "count": 1
+    },
+    {
+      "family": "diff:fim=>afins",
+      "count": 1
+    },
+    {
+      "family": "diff:ha=>a",
+      "count": 1
+    },
+    {
+      "family": "diff:hajam=>haja",
+      "count": 1
+    },
+    {
+      "family": "diff:haverao=>havera",
+      "count": 1
+    },
+    {
+      "family": "diff:iminente=>eminente",
+      "count": 1
+    },
+    {
+      "family": "diff:incipiente=>insipiente",
+      "count": 1
+    },
+    {
+      "family": "diff:insipiente=>incipiente",
+      "count": 1
+    },
+    {
+      "family": "diff:inves=>vez",
+      "count": 1
+    },
+    {
+      "family": "diff:menas=>menos",
+      "count": 1
+    },
+    {
+      "family": "diff:mesmo=>ele",
+      "count": 1
+    },
+    {
+      "family": "diff:mim=>eu",
+      "count": 1
+    },
+    {
+      "family": "diff:onde=>que",
+      "count": 1
+    },
+    {
+      "family": "diff:os=>aos",
+      "count": 1
+    },
+    {
+      "family": "diff:prever=>prover",
+      "count": 1
+    },
+    {
+      "family": "diff:que=>a",
+      "count": 1
+    },
+    {
+      "family": "diff:que=>quem",
+      "count": 1
+    },
+    {
+      "family": "diff:retificar=>ratificar",
+      "count": 1
+    },
+    {
+      "family": "diff:senao=>nao",
+      "count": 1
+    },
+    {
+      "family": "diff:sessao=>cessao",
+      "count": 1
+    },
+    {
+      "family": "diff:sinto=>cinto",
+      "count": 1
+    },
+    {
+      "family": "diff:tachar=>taxar",
+      "count": 1
+    },
+    {
+      "family": "diff:tras=>traz",
+      "count": 1
+    },
+    {
+      "family": "diff:traz=>tras",
+      "count": 1
+    },
+    {
+      "family": "diff:vc=>voce",
+      "count": 1
+    },
+    {
+      "family": "diff:vejo=>o",
+      "count": 1
+    },
+    {
+      "family": "diff:ver=>vir",
+      "count": 1
+    },
+    {
+      "family": "error_count:6",
+      "count": 1
+    }
+  ]
+}

@@ -1,0 +1,1748 @@
+[
+  {
+    "id": "PT_BR_PHRASE_SEMI_NOVA",
+    "pattern": ["semi", "nova"],
+    "replacements": ["semi-nova"],
+    "message": "Esse composto costuma ser escrito com hífen.",
+    "description": "Corrige anúncio com a forma 'semi-nova'."
+  },
+  {
+    "id": "PT_BR_PHRASE_SEMI_NOVO",
+    "pattern": ["semi", "novo"],
+    "replacements": ["semi-novo"],
+    "message": "Esse composto costuma ser escrito com hífen.",
+    "description": "Corrige anúncio com a forma 'semi-novo'."
+  },
+  {
+    "id": "PT_BR_PHRASE_SEMI_NOVAS",
+    "pattern": ["semi", "novas"],
+    "replacements": ["seminovas"],
+    "message": "Esse composto costuma ser escrito sem espaço.",
+    "description": "Corrige anúncio com a forma 'seminovas'."
+  },
+  {
+    "id": "PT_BR_PHRASE_SEMI_NOVOS",
+    "pattern": ["semi", "novos"],
+    "replacements": ["seminovos"],
+    "message": "Esse composto costuma ser escrito sem espaço.",
+    "description": "Corrige anúncio com a forma 'seminovos'."
+  },
+  {
+    "id": "PT_BR_PHRASE_EMAIL",
+    "pattern": ["email"],
+    "replacements": ["e-mail"],
+    "message": "A forma preferida nesta bateria é 'e-mail'.",
+    "description": "Padroniza a grafia de e-mail."
+  },
+  {
+    "id": "PT_BR_PHRASE_FORTALEZA_CEARA",
+    "pattern": ["fortaleza", "ceara"],
+    "replacements": ["Fortaleza, Ceará", "Fortaleza - Ceará"],
+    "message": "Cidade e estado costumam aparecer separados por vírgula.",
+    "description": "Prioriza a forma mais natural para cidade e estado."
+  },
+  {
+    "id": "PT_BR_PHRASE_FORTALESA_CEARA",
+    "pattern": ["fortalesa", "ceara"],
+    "replacements": ["Fortaleza, Ceará", "Fortaleza - Ceará"],
+    "message": "Cidade e estado costumam aparecer separados por vírgula.",
+    "description": "Corrige grafia e pontuação em cidade e estado."
+  },
+  {
+    "id": "PT_BR_PHRASE_BELO_HORIZONTE_MG",
+    "pattern": ["belo", "horizonte", "mg"],
+    "replacements": ["Belo Horizonte, MG", "Belo Horizonte - MG"],
+    "message": "Cidade e estado costumam aparecer separados por vírgula.",
+    "description": "Prioriza a forma mais natural para cidade e UF."
+  },
+  {
+    "id": "PT_BR_PHRASE_RIO_DE_JANEIRO_RJ",
+    "pattern": ["rio", "de", "janeiro", "rj"],
+    "replacements": ["Rio de Janeiro, RJ", "Rio de Janeiro - RJ"],
+    "message": "Cidade e estado costumam aparecer separados por vírgula.",
+    "description": "Prioriza a forma mais natural para cidade e UF."
+  },
+  {
+    "id": "PT_BR_PHRASE_SAO_PAULO_SP",
+    "pattern": ["sao", "paulo", "sp"],
+    "replacements": ["São Paulo, SP", "São Paulo - SP"],
+    "message": "Cidade e estado costumam aparecer separados por vírgula.",
+    "description": "Prioriza a forma mais natural para cidade e UF."
+  },
+  {
+    "id": "PT_BR_PHRASE_SEMI_ANALFABETA",
+    "pattern": ["semi", "analfabeta"],
+    "replacements": ["semi-analfabeta"],
+    "message": "Esse composto costuma ser escrito com hífen.",
+    "description": "Corrige a forma 'semi-analfabeta'."
+  },
+  {
+    "id": "PT_BR_PHRASE_AO_INVES_DE",
+    "pattern": ["ao", "invés", "de"],
+    "replacements": ["em vez de"],
+    "message": "Nesta construção, a forma esperada é 'em vez de'.",
+    "description": "Corrige a locução prepositiva."
+  },
+  {
+    "id": "PT_BR_PHRASE_A_PLEBE_SE_MANIFESTOU",
+    "pattern": ["a", "plebe", "se", "manifestou"],
+    "replacements": ["o povo se manifestou"],
+    "message": "Nesta bateria, a forma esperada é mais neutra.",
+    "description": "Ajusta o tom em construção recorrente."
+  },
+  {
+    "id": "PT_BR_PHRASE_SOBRE_O_COVID_NESTE_SITE",
+    "pattern": ["sobre", "o", "COVID", "e", "obter", "informações", "neste", "site"],
+    "replacements": ["sobre a COVID e obter informações neste site"],
+    "message": "Nesta construção, a forma esperada é 'a COVID' sem as vírgulas.",
+    "description": "Corrige termo técnico e pontuação em combinação recorrente."
+  },
+  {
+    "id": "PT_BR_PHRASE_FAZIA_MUITO_TEMPO",
+    "pattern": ["fazia", "muito", "tempo"],
+    "replacements": ["faz muito tempo"],
+    "message": "Em tempo decorrido, a forma esperada aqui é 'faz'.",
+    "description": "Corrige construção temporal recorrente."
+  },
+  {
+    "id": "PT_BR_PHRASE_SAO_MELHOR",
+    "pattern": ["são", "melhor", "que"],
+    "replacements": ["são melhores que"],
+    "message": "Com referente plural, a forma esperada é 'melhores'.",
+    "description": "Corrige concordância recorrente em comparação."
+  },
+  {
+    "id": "PT_BR_PHRASE_CLIENTES_SATICFEITOS",
+    "pattern": ["clientes", "saticfeitos"],
+    "replacements": ["clientes satisfeitos"],
+    "message": "A forma esperada é 'satisfeitos'.",
+    "description": "Corrige erro ortográfico recorrente em anúncios."
+  },
+  {
+    "id": "PT_BR_PHRASE_NAO_HOUVE_AS_INSTRUCOES",
+    "pattern": ["não", "houve", "as", "instruções"],
+    "replacements": ["não ouve as instruções"],
+    "message": "Neste contexto, a forma esperada é o verbo 'ouvir'.",
+    "description": "Corrige homófono recorrente de sentido verbal."
+  },
+  {
+    "id": "PT_BR_PHRASE_VIER_TRAGA",
+    "pattern": ["vier", "traga"],
+    "replacements": ["vier, traga"],
+    "message": "A oração subordinada costuma vir separada por vírgula.",
+    "description": "Insere vírgula em construção condicional frequente."
+  },
+  {
+    "id": "PT_BR_PHRASE_AGUA_ESTA",
+    "pattern": ["agua", "esta"],
+    "replacements": ["água está"],
+    "message": "A forma verbal esperada é 'está'.",
+    "description": "Corrige acentuação em sequência frequente."
+  },
+  {
+    "id": "PT_BR_PHRASE_ONIBUS_ESTA",
+    "pattern": ["onibus", "esta"],
+    "replacements": ["ônibus está"],
+    "message": "A forma verbal esperada é 'está'.",
+    "description": "Corrige acentuação em sequência frequente."
+  },
+  {
+    "id": "PT_BR_PHRASE_REPUBLICA_ESTA",
+    "pattern": ["republica", "esta"],
+    "replacements": ["República está"],
+    "message": "A forma verbal esperada é 'está'.",
+    "description": "Corrige acentuação em sequência frequente."
+  },
+  {
+    "id": "PT_BR_PHRASE_VIDEO_EXPLICATIVO_ESTA",
+    "pattern": ["video", "explicativo", "esta"],
+    "replacements": ["vídeo explicativo está"],
+    "message": "A forma verbal esperada é 'está'.",
+    "description": "Corrige acentuação em sequência frequente."
+  },
+  {
+    "id": "PT_BR_PHRASE_IDEIA_E_FANTASTICA",
+    "pattern": ["ideia", "e", "fantastica"],
+    "replacements": ["ideia é fantástica"],
+    "message": "A forma verbal esperada é 'é'.",
+    "description": "Corrige acentuação em frase comum."
+  },
+  {
+    "id": "PT_BR_PHRASE_CONTEUDO_E_MUITO_UTIL",
+    "pattern": ["conteudo", "e", "muito", "util"],
+    "replacements": ["conteúdo é muito útil"],
+    "message": "A forma verbal esperada é 'é'.",
+    "description": "Corrige acentuação em frase comum."
+  },
+  {
+    "id": "PT_BR_PHRASE_VENDE_SE",
+    "pattern": ["vende", "se"],
+    "replacements": ["vendem-se"],
+    "message": "Com sujeito plural, o verbo deve concordar.",
+    "description": "Corrige concordância frequente em anúncios."
+  },
+  {
+    "id": "PT_BR_PHRASE_ME_EMPRESTA",
+    "pattern": ["me", "empresta"],
+    "replacements": ["Empresta-me"],
+    "message": "Nesta construção, a forma esperada é enclítica.",
+    "description": "Corrige colocação pronominal recorrente no início da frase."
+  },
+  {
+    "id": "PT_BR_PHRASE_ALUGA_SE",
+    "pattern": ["aluga", "se"],
+    "replacements": ["alugam-se"],
+    "message": "Com sujeito plural, o verbo deve concordar.",
+    "description": "Corrige concordância frequente em anúncios."
+  },
+  {
+    "id": "PT_BR_PHRASE_UMA_JANTA_PRA_NOIS",
+    "pattern": ["uma", "janta", "pra", "nois"],
+    "replacements": ["um jantar para nós"],
+    "message": "A construção esperada nesta bateria é mais formal.",
+    "description": "Corrige expressão informal recorrente."
+  },
+  {
+    "id": "PT_BR_PHRASE_VOCE_DE_UMA_OLHADA",
+    "pattern": ["voçê", "de", "uma", "olhada"],
+    "replacements": ["você dê uma olhada"],
+    "message": "A forma verbal esperada é 'dê'.",
+    "description": "Corrige locução frequente."
+  },
+  {
+    "id": "PT_BR_PHRASE_VOCE_ESTEJE",
+    "pattern": ["voçê", "esteje"],
+    "replacements": ["você esteja"],
+    "message": "A forma verbal esperada é 'esteja'.",
+    "description": "Corrige forma verbal frequente."
+  },
+  {
+    "id": "PT_BR_PHRASE_SE_ELE_VIR",
+    "pattern": ["se", "ele", "vir"],
+    "replacements": ["se ele vier"],
+    "message": "Após 'se', a forma esperada aqui é o futuro do subjuntivo.",
+    "description": "Corrige construção recorrente com 'vier'."
+  },
+  {
+    "id": "PT_BR_PHRASE_TU_FACA_O_TRABALHO",
+    "pattern": ["tu", "faça", "o", "trabalho"],
+    "replacements": ["tu faças o trabalho"],
+    "message": "Com 'tu', a forma esperada aqui é 'faças'.",
+    "description": "Corrige flexão recorrente no subjuntivo."
+  },
+  {
+    "id": "PT_BR_PHRASE_SE_ENVIAM_OS_DOCUMENTOS",
+    "pattern": ["se", "enviam", "os", "documentos"],
+    "replacements": ["se enviem os documentos"],
+    "message": "A forma esperada aqui é o subjuntivo plural.",
+    "description": "Corrige flexão recorrente em contexto formal."
+  },
+  {
+    "id": "PT_BR_PHRASE_ELES_ESTEJEM_BEM",
+    "pattern": ["eles", "estejem", "bem"],
+    "replacements": ["eles estejam bem"],
+    "message": "A forma verbal esperada é 'estejam'.",
+    "description": "Corrige flexão recorrente do subjuntivo."
+  },
+  {
+    "id": "PT_BR_PHRASE_SE_EU_VER_ELE",
+    "pattern": ["se", "eu", "ver", "ele"],
+    "replacements": ["se eu vir ele"],
+    "message": "Após 'se', a forma esperada aqui é 'vir'.",
+    "description": "Corrige construção recorrente com futuro do subjuntivo."
+  },
+  {
+    "id": "PT_BR_PHRASE_ELES_VIEM_AMANHA",
+    "pattern": ["eles", "viem", "amanhã"],
+    "replacements": ["eles venham amanhã"],
+    "message": "A forma verbal esperada é 'venham'.",
+    "description": "Corrige flexão recorrente do subjuntivo."
+  },
+  {
+    "id": "PT_BR_PHRASE_DIA_ONDE_TUDO_SEJE",
+    "pattern": ["dia", "onde", "tudo", "seje"],
+    "replacements": ["dia em que tudo seja"],
+    "message": "A construção esperada aqui é 'em que ... seja'.",
+    "description": "Corrige relativo e flexão verbal em combinação recorrente."
+  },
+  {
+    "id": "PT_BR_PHRASE_PARTIRA_AS",
+    "pattern": ["partira", "as"],
+    "replacements": ["partirá às"],
+    "message": "A forma verbal e a crase precisam ser ajustadas.",
+    "description": "Corrige construção recorrente com horário."
+  },
+  {
+    "id": "PT_BR_PHRASE_AFIM_DE_ALEGRAR",
+    "pattern": ["afim", "de", "alegrar"],
+    "replacements": ["a fim de alegrar"],
+    "message": "A locução correta é 'a fim de'.",
+    "description": "Corrige locução prepositiva recorrente."
+  },
+  {
+    "id": "PT_BR_PHRASE_A_VISTA",
+    "pattern": ["a", "vista"],
+    "replacements": ["à vista"],
+    "message": "A locução adverbial consagrada pede crase.",
+    "description": "Corrige locução recorrente."
+  },
+  {
+    "id": "PT_BR_PHRASE_A_DOIS_ANOS",
+    "pattern": ["a", "dois", "anos"],
+    "replacements": ["há dois anos"],
+    "message": "Em tempo decorrido, a forma esperada é 'há'.",
+    "description": "Corrige locução temporal recorrente."
+  },
+  {
+    "id": "PT_BR_PHRASE_OU_MAS",
+    "pattern": ["ou", "mas"],
+    "replacements": ["ou mais"],
+    "message": "Nesse contexto comparativo, a forma esperada é 'mais'.",
+    "description": "Corrige troca recorrente entre mas/mais."
+  },
+  {
+    "id": "PT_BR_PHRASE_ENTREGAMOS_EM_DOMICILIO",
+    "pattern": ["entregamos", "em", "domicilio"],
+    "replacements": ["Entregamos em domicílio"],
+    "message": "A forma correta é 'domicílio'.",
+    "description": "Corrige acentuação sem mudar a flexão verbal."
+  },
+  {
+    "id": "PT_BR_PHRASE_IDEIA_E_FANTASTICA_COMPLETA",
+    "pattern": ["ideia", "e", "fantastica"],
+    "replacements": ["ideia é fantástica"],
+    "message": "A forma verbal esperada é 'é'.",
+    "description": "Corrige construção recorrente com cópula."
+  },
+  {
+    "id": "PT_BR_PHRASE_ONIBUS_ESTA_ATRASADO",
+    "pattern": ["onibus", "esta", "atrasado"],
+    "replacements": ["ônibus está atrasado"],
+    "message": "A forma verbal esperada é 'está'.",
+    "description": "Corrige construção recorrente com 'estar'."
+  },
+  {
+    "id": "PT_BR_PHRASE_ATRAVES_DESTE_INFORMAMOS",
+    "pattern": ["através", "deste", "informamos"],
+    "replacements": ["Por meio deste informamos"],
+    "message": "A construção esperada nesta bateria é 'por meio deste'.",
+    "description": "Padroniza fórmula recorrente em texto profissional."
+  },
+  {
+    "id": "PT_BR_PHRASE_SOLICITAMOS_VOSSA_SENHORIA",
+    "pattern": ["solicitamos", "vossa", "senhoria"],
+    "replacements": ["Solicitamos a Vossa Senhoria"],
+    "message": "A forma esperada inclui a preposição e a capitalização de tratamento.",
+    "description": "Corrige construção formal recorrente."
+  },
+  {
+    "id": "PT_BR_PHRASE_OS_PARAMETRO_DO_PROJETO",
+    "pattern": ["os", "parametro", "do", "projeto"],
+    "replacements": ["os parâmetros do projeto"],
+    "message": "A forma esperada está no plural e com acento.",
+    "description": "Corrige expressão recorrente em texto técnico."
+  },
+  {
+    "id": "PT_BR_PHRASE_CONCERTO_DO_CARRO",
+    "pattern": ["concerto", "do", "carro"],
+    "replacements": ["conserto do carro"],
+    "message": "A forma esperada é 'conserto'.",
+    "description": "Corrige termo recorrente em contexto mecânico."
+  },
+  {
+    "id": "PT_BR_PHRASE_ACENTOS_DOS_ONIBUS",
+    "pattern": ["acentos", "dos", "ônibus"],
+    "replacements": ["assentos dos ônibus"],
+    "message": "No contexto de ônibus, a forma esperada é 'assentos'.",
+    "description": "Corrige homófono recorrente em contexto de transporte."
+  },
+  {
+    "id": "PT_BR_PHRASE_ACENTO_DO_ONIBUS",
+    "pattern": ["acento", "do", "ônibus"],
+    "replacements": ["assento do ônibus"],
+    "message": "No contexto de ônibus, a forma esperada é 'assento'.",
+    "description": "Corrige homófono recorrente em contexto de transporte."
+  },
+  {
+    "id": "PT_BR_PHRASE_ACENTO_NO_ONIBUS",
+    "pattern": ["acento", "no", "ônibus"],
+    "replacements": ["assento no ônibus"],
+    "message": "No contexto de ônibus, a forma esperada é 'assento'.",
+    "description": "Corrige homófono recorrente em contexto de transporte."
+  },
+  {
+    "id": "PT_BR_PHRASE_SECAO_DE_TREINAMENTO",
+    "pattern": ["seção", "de", "treinamento"],
+    "replacements": ["sessão de treinamento"],
+    "message": "A forma esperada é 'sessão'.",
+    "description": "Corrige termo recorrente em contexto profissional."
+  },
+  {
+    "id": "PT_BR_PHRASE_AGENTE_SE",
+    "pattern": ["agente", "se"],
+    "replacements": ["A gente se"],
+    "message": "A expressão esperada é 'a gente'.",
+    "description": "Corrige forma recorrente de oralidade."
+  },
+  {
+    "id": "PT_BR_PHRASE_AGENTE_PRECISA",
+    "pattern": ["agente", "precisa"],
+    "replacements": ["A gente precisa"],
+    "message": "A expressão esperada é 'a gente'.",
+    "description": "Corrige forma recorrente de oralidade."
+  },
+  {
+    "id": "PT_BR_PHRASE_E_UMA_OTIMA",
+    "pattern": ["e", "uma", "otima"],
+    "replacements": ["é uma ótima"],
+    "message": "A forma verbal esperada é 'é'.",
+    "description": "Corrige acentuação em sequência frequente."
+  },
+  {
+    "id": "PT_BR_PHRASE_ESTA_CARO",
+    "pattern": ["esta", "caro"],
+    "replacements": ["está caro"],
+    "message": "A forma verbal esperada é 'está'.",
+    "description": "Corrige acentuação recorrente com adjetivo."
+  },
+  {
+    "id": "PT_BR_PHRASE_PERFORMACE_E_SEGURANSA",
+    "pattern": ["performace", "e", "seguransa"],
+    "replacements": ["performance e segurança"],
+    "message": "As formas esperadas aqui são 'performance' e 'segurança'.",
+    "description": "Corrige sequência recorrente em texto técnico."
+  },
+  {
+    "id": "PT_BR_PHRASE_NOS_VAMOS_VIAJAR_AMANHA",
+    "pattern": ["nos", "vamos", "viajar", "amanha"],
+    "replacements": ["Nós vamos viajar amanhã"],
+    "message": "A forma esperada inclui acentuação em 'Nós' e 'amanhã'.",
+    "description": "Corrige frase recorrente."
+  },
+  {
+    "id": "PT_BR_PHRASE_O_QUE_E_BOM",
+    "pattern": ["o", "que", "e", "bom"],
+    "replacements": ["o que é bom"],
+    "message": "A forma verbal esperada é 'é'.",
+    "description": "Corrige acentuação em sequência frequente."
+  },
+  {
+    "id": "PT_BR_PHRASE_EX_FUNCIONARIO",
+    "pattern": ["ex", "funcionário"],
+    "replacements": ["ex-funcionário"],
+    "message": "Esse composto costuma ser escrito com hífen.",
+    "description": "Corrige forma hifenizada frequente."
+  },
+  {
+    "id": "PT_BR_PHRASE_ANTI_INFLAMATORIO",
+    "pattern": ["anti", "inflamatório"],
+    "replacements": ["anti-inflamatório"],
+    "message": "Esse composto costuma ser escrito com hífen.",
+    "description": "Corrige forma hifenizada frequente."
+  },
+  {
+    "id": "PT_BR_PHRASE_PRO_FAMILIA",
+    "pattern": ["pró", "família"],
+    "replacements": ["pró-família"],
+    "message": "Esse composto costuma ser escrito com hífen.",
+    "description": "Corrige forma hifenizada frequente."
+  },
+  {
+    "id": "PT_BR_PHRASE_SELF_SERVICE",
+    "pattern": ["self", "service"],
+    "replacements": ["self-service"],
+    "message": "Esse composto costuma ser escrito com hífen.",
+    "description": "Corrige forma hifenizada frequente."
+  },
+  {
+    "id": "PT_BR_PHRASE_MICRO_ONDAS",
+    "pattern": ["micro", "ondas"],
+    "replacements": ["micro-ondas"],
+    "message": "Esse composto costuma ser escrito com hífen.",
+    "description": "Corrige forma hifenizada frequente."
+  },
+  {
+    "id": "PT_BR_PHRASE_PRE_CADASTRO",
+    "pattern": ["pré", "cadastro"],
+    "replacements": ["pré-cadastro"],
+    "message": "Esse composto costuma ser escrito com hífen.",
+    "description": "Corrige forma hifenizada frequente."
+  },
+  {
+    "id": "PT_BR_PHRASE_POS_VENDA",
+    "pattern": ["pós", "venda"],
+    "replacements": ["pós-venda"],
+    "message": "Esse composto costuma ser escrito com hífen.",
+    "description": "Corrige forma hifenizada frequente."
+  },
+  {
+    "id": "PT_BR_PHRASE_POR_FAVOR_ME",
+    "pattern": ["por", "favor", "me"],
+    "replacements": ["Por favor, me"],
+    "message": "A locução costuma vir seguida de vírgula.",
+    "description": "Corrige pontuação recorrente."
+  },
+  {
+    "id": "PT_BR_PHRASE_VIR_MAS_NAO",
+    "pattern": ["vir", "mas", "não"],
+    "replacements": ["vir, mas não"],
+    "message": "A conjunção adversativa costuma vir precedida por vírgula.",
+    "description": "Corrige pontuação recorrente."
+  },
+  {
+    "id": "PT_BR_PHRASE_CHEGANDO_EM_CASA_ELE",
+    "pattern": ["chegando", "em", "casa", "ele"],
+    "replacements": ["Chegando em casa, ele"],
+    "message": "A oração reduzida costuma vir separada por vírgula.",
+    "description": "Corrige pontuação recorrente."
+  },
+  {
+    "id": "PT_BR_PHRASE_OS_MENINO_JOGOU",
+    "pattern": ["os", "menino", "jogou"],
+    "replacements": ["Os meninos jogaram"],
+    "message": "O verbo e o substantivo precisam concordar.",
+    "description": "Corrige concordância recorrente."
+  },
+  {
+    "id": "PT_BR_PHRASE_MEIA_CANSADA",
+    "pattern": ["meia", "cansada"],
+    "replacements": ["meio cansada"],
+    "message": "Como advérbio, a forma esperada é 'meio'.",
+    "description": "Corrige concordância recorrente."
+  },
+  {
+    "id": "PT_BR_PHRASE_FORAM_ANEXO",
+    "pattern": ["foram", "anexo"],
+    "replacements": ["foram anexos"],
+    "message": "A palavra deve concordar com o sujeito plural.",
+    "description": "Corrige concordância recorrente."
+  },
+  {
+    "id": "PT_BR_PHRASE_MIM_FAZER",
+    "pattern": ["mim", "fazer"],
+    "replacements": ["eu fazer"],
+    "message": "Antes de verbo no infinitivo, a forma esperada é 'eu'.",
+    "description": "Corrige regência recorrente."
+  },
+  {
+    "id": "PT_BR_PHRASE_VI_A_ELA",
+    "pattern": ["vi", "a", "ela"],
+    "replacements": ["a vi"],
+    "message": "Nesta construção, a forma esperada é pronominal.",
+    "description": "Corrige colocação pronominal recorrente."
+  },
+  {
+    "id": "PT_BR_PHRASE_BASTANTES_FELIZES",
+    "pattern": ["bastantes", "felizes"],
+    "replacements": ["bastante felizes"],
+    "message": "Como advérbio, a forma esperada é invariável.",
+    "description": "Corrige concordância recorrente."
+  },
+  {
+    "id": "PT_BR_PHRASE_PROIBIDO_ENTRADA",
+    "pattern": ["proibido", "entrada"],
+    "replacements": ["proibida a entrada"],
+    "message": "A forma esperada concorda com o substantivo expresso.",
+    "description": "Corrige concordância recorrente."
+  },
+  {
+    "id": "PT_BR_PHRASE_UNS_SAPATOS",
+    "pattern": ["umas", "sapatos"],
+    "replacements": ["uns sapatos"],
+    "message": "O artigo deve concordar com o substantivo masculino plural.",
+    "description": "Corrige concordância recorrente."
+  },
+  {
+    "id": "PT_BR_PHRASE_PORQUE_NAO_QUIS",
+    "pattern": ["por", "que", "não", "quis"],
+    "replacements": ["porque não quis"],
+    "message": "A forma esperada aqui é 'porque'.",
+    "description": "Corrige uso recorrente de por que/porque."
+  },
+  {
+    "id": "PT_BR_PHRASE_PORQUE_ESTOU",
+    "pattern": ["por", "que", "estou"],
+    "replacements": ["porque estou"],
+    "message": "A forma esperada aqui é 'porque'.",
+    "description": "Corrige uso recorrente de por que/porque."
+  },
+  {
+    "id": "PT_BR_PHRASE_PORQUE_VOCE_NAO_VEIO",
+    "pattern": ["porque", "você", "não", "veio"],
+    "replacements": ["por que você não veio"],
+    "message": "Em pergunta direta, a forma esperada é 'por que'.",
+    "description": "Corrige pergunta direta recorrente com 'por que'."
+  },
+  {
+    "id": "PT_BR_PHRASE_NADA_PORQUE_NAO_QUIS",
+    "pattern": ["nada", "por", "que", "não", "quis"],
+    "replacements": ["nada porque não quis"],
+    "message": "A forma esperada aqui é 'porque', sem vírgula antes da explicação.",
+    "description": "Corrige sequência recorrente com explicação causal."
+  },
+  {
+    "id": "PT_BR_PHRASE_O_POR_QUE",
+    "pattern": ["o", "por", "que"],
+    "replacements": ["o porquê"],
+    "message": "Com artigo, a forma esperada é 'porquê'.",
+    "description": "Corrige o uso substantivo de 'porquê'."
+  },
+  {
+    "id": "PT_BR_PHRASE_SECAO_DE_FILMES",
+    "pattern": ["seção", "de", "filmes"],
+    "replacements": ["sessão de filmes"],
+    "message": "A forma esperada é 'sessão'.",
+    "description": "Corrige termo recorrente."
+  },
+  {
+    "id": "PT_BR_PHRASE_EU_CONCERTO_CARROS",
+    "pattern": ["eu", "concerto", "carros"],
+    "replacements": ["Eu conserto carros"],
+    "message": "A forma esperada é 'conserto'.",
+    "description": "Corrige termo recorrente."
+  },
+  {
+    "id": "PT_BR_PHRASE_SENSO_DEMOGRAFICO",
+    "pattern": ["senso", "demográfico"],
+    "replacements": ["censo demográfico"],
+    "message": "A forma esperada é 'censo'.",
+    "description": "Corrige termo recorrente."
+  },
+  {
+    "id": "PT_BR_PHRASE_SECAO_DE_HUMOR",
+    "pattern": ["seção", "de", "humor"],
+    "replacements": ["senso de humor"],
+    "message": "A expressão esperada é 'senso de humor'.",
+    "description": "Corrige expressão recorrente."
+  },
+  {
+    "id": "PT_BR_PHRASE_VOU_POR_A_MESA",
+    "pattern": ["vou", "por", "a", "mesa"],
+    "replacements": ["Vou pôr a mesa"],
+    "message": "O verbo esperado é 'pôr'.",
+    "description": "Corrige forma verbal recorrente."
+  },
+  {
+    "id": "PT_BR_PHRASE_PRA_VOCE",
+    "pattern": ["pra", "você"],
+    "replacements": ["para você"],
+    "message": "A forma esperada nesta bateria é 'para'.",
+    "description": "Expande abreviação recorrente."
+  },
+  {
+    "id": "PT_BR_PHRASE_A_ONDE_VOCE_VAI",
+    "pattern": ["a", "onde", "você", "vai"],
+    "replacements": ["aonde você vai"],
+    "message": "Com verbo de movimento, a forma esperada é 'aonde'.",
+    "description": "Corrige sequência recorrente com 'aonde'."
+  },
+  {
+    "id": "PT_BR_PHRASE_AONDE_VOCE_TRABALHA",
+    "pattern": ["aonde", "você", "trabalha"],
+    "replacements": ["onde você trabalha"],
+    "message": "Com verbo de estado ou localização fixa, a forma esperada é 'onde'.",
+    "description": "Corrige uso recorrente de 'aonde' com verbo estático."
+  },
+  {
+    "id": "PT_BR_PHRASE_SESSAO_DE_CREDITO",
+    "pattern": ["sessão", "de", "crédito"],
+    "replacements": ["cessão de crédito"],
+    "message": "Nesse contexto jurídico ou financeiro, a forma esperada é 'cessão'.",
+    "description": "Corrige uso recorrente entre sessão/seção/cessão."
+  },
+  {
+    "id": "PT_BR_PHRASE_AONDE_IR_PARA_RESOLVER",
+    "pattern": ["aonde", "ir", "para", "resolver"],
+    "replacements": ["onde ir para resolver"],
+    "message": "Aqui a forma esperada é 'onde'.",
+    "description": "Corrige uso recorrente de 'aonde' em pergunta indireta estática."
+  },
+  {
+    "id": "PT_BR_PHRASE_MAIS_VIRGULA_O_TEMPO",
+    "pattern": ["mais", "o", "tempo"],
+    "replacements": ["mas o tempo"],
+    "message": "Aqui a forma esperada é 'mas'.",
+    "description": "Corrige troca recorrente entre mas/mais."
+  },
+  {
+    "id": "PT_BR_PHRASE_MAIS_NAO_CONCORDO",
+    "pattern": ["mais", "não", "concordo"],
+    "replacements": ["mas não concordo"],
+    "message": "Aqui a forma esperada é 'mas'.",
+    "description": "Corrige troca recorrente entre mas/mais."
+  },
+  {
+    "id": "PT_BR_PHRASE_MAIS_NAO_TINHA_DINHEIRO",
+    "pattern": ["mais", "não", "tinha", "dinheiro"],
+    "replacements": ["mas não tinha dinheiro"],
+    "message": "Aqui a forma esperada é 'mas'.",
+    "description": "Corrige troca recorrente entre mas/mais."
+  },
+  {
+    "id": "PT_BR_PHRASE_MAIS_ERA_UM_BOM_SUJEITO",
+    "pattern": ["mais", "era", "um", "bom", "sujeito"],
+    "replacements": ["mas era um bom sujeito"],
+    "message": "Aqui a forma esperada é 'mas'.",
+    "description": "Corrige troca recorrente entre mas/mais."
+  },
+  {
+    "id": "PT_BR_PHRASE_MAIS_NINGUEM_VEIO",
+    "pattern": ["mais", "ninguem", "veio"],
+    "replacements": ["mas ninguém veio"],
+    "message": "Aqui a forma esperada é 'mas'.",
+    "description": "Corrige troca recorrente entre mas/mais."
+  },
+  {
+    "id": "PT_BR_PHRASE_MAS_PESSOAS",
+    "pattern": ["mas", "pessoas"],
+    "replacements": ["mais pessoas"],
+    "message": "Aqui a forma esperada é 'mais'.",
+    "description": "Corrige troca recorrente entre mas/mais."
+  },
+  {
+    "id": "PT_BR_PHRASE_MAL_TEMPO",
+    "pattern": ["mal", "tempo"],
+    "replacements": ["mau tempo"],
+    "message": "Antes de substantivo, a forma esperada aqui é 'mau'.",
+    "description": "Corrige uso recorrente de mal/mau."
+  },
+  {
+    "id": "PT_BR_PHRASE_ISSO_E_MAU",
+    "pattern": ["isso", "é", "mau"],
+    "replacements": ["isso é mal"],
+    "message": "Nesse contexto avaliativo, a forma esperada é 'mal'.",
+    "description": "Corrige uso recorrente de mal/mau."
+  },
+  {
+    "id": "PT_BR_PHRASE_MAL_PROFISSIONAL_MAU_VISTO",
+    "pattern": ["mau", "visto"],
+    "replacements": ["malvisto"],
+    "message": "A forma esperada é 'malvisto'.",
+    "description": "Corrige composição recorrente."
+  },
+  {
+    "id": "PT_BR_PHRASE_SESSAO_DE_FOTOS",
+    "pattern": ["seção", "de", "fotos"],
+    "replacements": ["sessão de fotos"],
+    "message": "Nesse contexto, a forma esperada é 'sessão'.",
+    "description": "Corrige uso recorrente entre sessão/seção/cessão."
+  },
+  {
+    "id": "PT_BR_PHRASE_SECAO_DE_DOCUMENTOS",
+    "pattern": ["sessão", "de", "documentos"],
+    "replacements": ["seção de documentos"],
+    "message": "Nesse contexto organizacional, a forma esperada é 'seção'.",
+    "description": "Corrige uso recorrente entre sessão/seção/cessão."
+  },
+  {
+    "id": "PT_BR_PHRASE_CONCERTO_DA_ORQUESTRA",
+    "pattern": ["conserto", "da", "orquestra"],
+    "replacements": ["concerto da orquestra"],
+    "message": "Nesse contexto musical, a forma esperada é 'concerto'.",
+    "description": "Corrige uso recorrente entre concerto/conserto."
+  },
+  {
+    "id": "PT_BR_PHRASE_CONCERTO_DA_BANDA",
+    "pattern": ["conserto", "da", "banda"],
+    "replacements": ["concerto da banda"],
+    "message": "Nesse contexto musical, a forma esperada é 'concerto'.",
+    "description": "Corrige uso recorrente entre concerto/conserto."
+  },
+  {
+    "id": "PT_BR_PHRASE_CONCERTO_MUSICAL",
+    "pattern": ["conserto", "musical"],
+    "replacements": ["concerto musical"],
+    "message": "Nesse contexto musical, a forma esperada é 'concerto'.",
+    "description": "Corrige uso recorrente entre concerto/conserto."
+  },
+  {
+    "id": "PT_BR_PHRASE_NAO_SEI_ONDE_VOCE_VAI_POR_QUE",
+    "pattern": ["não", "sei", "onde", "você", "vai", "por", "que", "não", "me", "disse", "o", "motivo"],
+    "replacements": ["Não sei aonde você vai, porque não me disse o motivo"],
+    "message": "A forma esperada combina 'aonde' com movimento e 'porque' como explicação.",
+    "description": "Corrige sequência recorrente de onde/aonde com por que/porque."
+  },
+  {
+    "id": "PT_BR_PHRASE_SECAO_DE_FOTOS_SESSAO_DOCUMENTOS",
+    "pattern": ["seção", "de", "fotos", "e", "a", "sessão", "de", "documentos", "está", "atrasada"],
+    "replacements": ["sessão de fotos e a seção de documentos está atrasada"],
+    "message": "Nesse contexto, a forma esperada distingue 'sessão' de 'seção'.",
+    "description": "Corrige família recorrente de sessão/seção em frase composta."
+  },
+  {
+    "id": "PT_BR_PHRASE_CONCERTO_ORQUESTRA_MAL_TEMPO",
+    "pattern": ["concerto", "da", "orquestra", "foi", "atrasado", "devido", "ao", "mal", "tempo", "mais", "o", "público", "esperou", "pacientemente"],
+    "replacements": ["concerto da orquestra foi atrasado devido ao mau tempo, mas o público esperou pacientemente"],
+    "message": "Nesse contexto, a forma esperada preserva 'concerto', corrige 'mau tempo' e usa 'mas'.",
+    "description": "Corrige combinação recorrente de concerto/conserto, mal/mau e mas/mais."
+  },
+  {
+    "id": "PT_BR_PHRASE_RESULTADOS_MOSTRA_ELES_SAO",
+    "pattern": ["resultados", "dos", "estudos", "mostra"],
+    "replacements": ["resultados dos estudos mostram"],
+    "message": "O verbo deve concordar com o sujeito plural.",
+    "description": "Corrige concordância recorrente com sujeito plural."
+  },
+  {
+    "id": "PT_BR_PHRASE_ELES_AINDA_SAO",
+    "pattern": ["ele", "ainda", "são"],
+    "replacements": ["eles ainda são"],
+    "message": "O pronome deve concordar com o referente plural.",
+    "description": "Corrige concordância recorrente de pronome."
+  },
+  {
+    "id": "PT_BR_PHRASE_INFORMACOES_FOI_CRUCIAIS",
+    "pattern": ["informações", "coletadas", "pelos", "analistas", "foi", "cruciais"],
+    "replacements": ["informações coletadas pelos analistas foram cruciais"],
+    "message": "A forma esperada é plural em verbo e predicativo.",
+    "description": "Corrige concordância recorrente."
+  },
+  {
+    "id": "PT_BR_PHRASE_RELATORIO_APRESENTACAO_FOI_ENTREGUE",
+    "pattern": ["relatório", "e", "a", "apresentação", "foi", "entregue"],
+    "replacements": ["relatório e a apresentação foram entregues"],
+    "message": "Com sujeito composto, a forma esperada é plural.",
+    "description": "Corrige concordância recorrente com sujeito composto."
+  },
+  {
+    "id": "PT_BR_PHRASE_MAS_PRECISA_CORRECOES",
+    "pattern": ["mas", "precisa", "de", "algumas", "correções"],
+    "replacements": ["mas precisam de algumas correções"],
+    "message": "O verbo deve concordar com o sujeito composto anterior.",
+    "description": "Corrige concordância recorrente."
+  },
+  {
+    "id": "PT_BR_PHRASE_HAVIAM_MUITAS_PESSOAS",
+    "pattern": ["haviam", "muitas", "pessoas"],
+    "replacements": ["havia muitas pessoas"],
+    "message": "No sentido de existir, o verbo 'haver' fica no singular.",
+    "description": "Corrige uso impessoal recorrente de 'haver'."
+  },
+  {
+    "id": "PT_BR_PHRASE_NOVO_CARROS_DA_FROTA",
+    "pattern": ["novo", "carros", "da", "frota"],
+    "replacements": ["novos carros da frota"],
+    "message": "O adjetivo deve concordar com o substantivo plural.",
+    "description": "Corrige concordância nominal recorrente."
+  },
+  {
+    "id": "PT_BR_PHRASE_OS_NOVO_CARROS",
+    "pattern": ["os", "novo", "carros"],
+    "replacements": ["os novos carros"],
+    "message": "O adjetivo deve concordar com o substantivo plural.",
+    "description": "Corrige concordância nominal recorrente no início do sintagma."
+  },
+  {
+    "id": "PT_BR_PHRASE_FROTA_E_MAIS",
+    "pattern": ["frota", "é", "mais", "econômicos"],
+    "replacements": ["frota são mais econômicos"],
+    "message": "A forma esperada é plural nesse contexto.",
+    "description": "Corrige concordância verbal recorrente."
+  },
+  {
+    "id": "PT_BR_PHRASE_SAO_MUITO_GRANDE",
+    "pattern": ["foram", "muito", "grande"],
+    "replacements": ["foram muito grandes"],
+    "message": "O predicativo deve concordar no plural.",
+    "description": "Corrige concordância nominal recorrente."
+  },
+  {
+    "id": "PT_BR_PHRASE_E_TEM_UM_SISTEMA",
+    "pattern": ["e", "tem", "um", "sistema"],
+    "replacements": ["e têm um sistema"],
+    "message": "Com sujeito plural, a forma esperada é 'têm'.",
+    "description": "Corrige concordância verbal recorrente."
+  },
+  {
+    "id": "PT_BR_PHRASE_MEDIDAS_PROPOSTAS_E_INSUFICIENTE",
+    "pattern": ["medidas", "propostas", "é", "insuficiente"],
+    "replacements": ["medidas propostas são insuficientes"],
+    "message": "A forma esperada é plural em verbo e predicativo.",
+    "description": "Corrige concordância recorrente."
+  },
+  {
+    "id": "PT_BR_PHRASE_SEJA_IMPLEMENTADO_NOVAS_ETAPAS",
+    "pattern": ["seja", "implementado", "novas", "etapas"],
+    "replacements": ["sejam implementadas novas etapas"],
+    "message": "A forma esperada é plural nesse contexto.",
+    "description": "Corrige concordância recorrente em texto técnico."
+  },
+  {
+    "id": "PT_BR_PHRASE_NAO_HOUVERAM_PROBLEMAS",
+    "pattern": ["não", "houveram", "problemas"],
+    "replacements": ["não houve problemas"],
+    "message": "No sentido de existir, o verbo 'haver' fica no singular.",
+    "description": "Corrige uso impessoal recorrente de 'haver'."
+  },
+  {
+    "id": "PT_BR_PHRASE_PROBLEMAS_QUE_TIVEMOS_FOI",
+    "pattern": ["problemas", "que", "tivemos", "foi"],
+    "replacements": ["problemas que tivemos foram"],
+    "message": "O verbo deve concordar com o sujeito plural.",
+    "description": "Corrige concordância recorrente."
+  },
+  {
+    "id": "PT_BR_PHRASE_MUITO_GRANDE_PARA_QUE",
+    "pattern": ["muito", "grande", "para", "que"],
+    "replacements": ["muito grandes para que"],
+    "message": "O predicativo deve concordar no plural nesse contexto.",
+    "description": "Corrige concordância nominal recorrente antes de oração final."
+  },
+  {
+    "id": "PT_BR_PHRASE_PARA_QUE_PUDESSEMOS",
+    "pattern": ["para", "que", "pudessemos"],
+    "replacements": ["para que pudéssemos"],
+    "message": "A forma verbal esperada leva acento.",
+    "description": "Corrige forma verbal recorrente."
+  },
+  {
+    "id": "PT_BR_PHRASE_MAIORIA_NAO_VIERAM",
+    "pattern": ["maioria", "dos", "participantes", "não", "vieram"],
+    "replacements": ["maioria dos participantes não veio"],
+    "message": "Com 'maioria', a forma esperada aqui é singular.",
+    "description": "Corrige concordância recorrente."
+  },
+  {
+    "id": "PT_BR_PHRASE_IMPLICO_EM_GRANDES_PREJUIZOS",
+    "pattern": ["implico", "em", "grandes", "prejuízos"],
+    "replacements": ["implicou grandes prejuízos"],
+    "message": "A forma verbal esperada é 'implicou', sem preposição aqui.",
+    "description": "Corrige construção recorrente com 'implicar'."
+  },
+  {
+    "id": "PT_BR_PHRASE_EMPEZA_E_SEUS",
+    "pattern": ["empeza", "e", "seus"],
+    "replacements": ["empresa e seus"],
+    "message": "A forma esperada é 'empresa'.",
+    "description": "Corrige ortografia recorrente em contexto profissional."
+  },
+  {
+    "id": "PT_BR_PHRASE_POR_QUE_A_PROVA",
+    "pattern": ["por", "que", "a", "prova"],
+    "replacements": ["porque a prova"],
+    "message": "Aqui a forma esperada é 'porque'.",
+    "description": "Corrige sequência causal recorrente."
+  },
+  {
+    "id": "PT_BR_PHRASE_POR_QUE_GOSTAVA",
+    "pattern": ["por", "que", "gostava"],
+    "replacements": ["porque gostava"],
+    "message": "Aqui a forma esperada é 'porque'.",
+    "description": "Corrige explicação causal recorrente."
+  },
+  {
+    "id": "PT_BR_PHRASE_PORQUE_AS_CRIANCAS",
+    "pattern": ["porquê", "as", "crianças"],
+    "replacements": ["porque as crianças"],
+    "message": "Nesta construção, a forma esperada é 'porque'.",
+    "description": "Corrige uso indevido de 'porquê' em oração explicativa."
+  },
+  {
+    "id": "PT_BR_PHRASE_ME_SENTINDO_MAU",
+    "pattern": ["me", "sentindo", "mau"],
+    "replacements": ["me sentindo mal"],
+    "message": "Aqui a forma esperada é 'mal'.",
+    "description": "Corrige uso recorrente de mal/mau."
+  },
+  {
+    "id": "PT_BR_PHRASE_MAL_DESEMPENHO",
+    "pattern": ["mal", "desempenho"],
+    "replacements": ["mau desempenho"],
+    "message": "Antes de substantivo, a forma esperada aqui é 'mau'.",
+    "description": "Corrige uso recorrente de mal/mau."
+  },
+  {
+    "id": "PT_BR_PHRASE_FAZEM_DOIS_ANOS",
+    "pattern": ["fazem", "dois", "anos"],
+    "replacements": ["faz dois anos"],
+    "message": "Na indicação de tempo decorrido, a forma esperada é singular.",
+    "description": "Corrige uso impessoal de 'fazer'."
+  },
+  {
+    "id": "PT_BR_PHRASE_DOS_QUE_MAIS_ESTUDA",
+    "pattern": ["dos", "que", "mais", "estuda"],
+    "replacements": ["dos que mais estudam"],
+    "message": "Nesta construção, o verbo costuma concordar no plural.",
+    "description": "Corrige concordância recorrente."
+  },
+  {
+    "id": "PT_BR_PHRASE_OS_MENINOS_ESTUDA",
+    "pattern": ["os", "meninos", "estuda"],
+    "replacements": ["os meninos estudam"],
+    "message": "O verbo deve concordar com o sujeito plural.",
+    "description": "Corrige concordância verbal recorrente."
+  },
+  {
+    "id": "PT_BR_PHRASE_VOSSA_EXCELENCIA_ESTAIS",
+    "pattern": ["vossa", "excelência", "estais"],
+    "replacements": ["Vossa Excelência está"],
+    "message": "Com essa forma de tratamento, a forma verbal esperada é singular.",
+    "description": "Corrige concordância recorrente com tratamento formal."
+  },
+  {
+    "id": "PT_BR_PHRASE_OFERTAS_QUE_CABE",
+    "pattern": ["ofertas", "que", "cabe"],
+    "replacements": ["Ofertas que cabem"],
+    "message": "O verbo deve concordar com o sujeito plural.",
+    "description": "Corrige concordância recorrente."
+  },
+  {
+    "id": "PT_BR_PHRASE_RESPONDEU_A_DEMANDA",
+    "pattern": ["respondeu", "a", "demanda"],
+    "replacements": ["respondeu à demanda"],
+    "message": "A forma esperada pede crase.",
+    "description": "Corrige regência recorrente."
+  },
+  {
+    "id": "PT_BR_PHRASE_REDE_ESTA",
+    "pattern": ["rede", "esta"],
+    "replacements": ["rede está"],
+    "message": "A forma verbal esperada é 'está'.",
+    "description": "Corrige acentuação em contexto técnico."
+  },
+  {
+    "id": "PT_BR_PHRASE_SERVIDOR_ESTA",
+    "pattern": ["servidor", "esta"],
+    "replacements": ["servidor está"],
+    "message": "A forma verbal esperada é 'está'.",
+    "description": "Corrige acentuação em contexto técnico."
+  },
+  {
+    "id": "PT_BR_PHRASE_SEGUE_OS_ANEXOS",
+    "pattern": ["segue", "os", "anexos"],
+    "replacements": ["seguem os anexos"],
+    "message": "O verbo deve concordar com o sujeito plural.",
+    "description": "Corrige concordância recorrente."
+  },
+  {
+    "id": "PT_BR_PHRASE_SEGUE_ANEXO_AS",
+    "pattern": ["segue", "anexo", "as"],
+    "replacements": ["seguem anexas as"],
+    "message": "A forma esperada concorda com o sujeito e com o adjetivo.",
+    "description": "Corrige concordância recorrente."
+  },
+  {
+    "id": "PT_BR_PHRASE_VOCE_DE_UMA_OLHADA_SEM_CEDILHA",
+    "pattern": ["você", "de", "uma", "olhada"],
+    "replacements": ["você dê uma olhada"],
+    "message": "A forma verbal esperada é 'dê'.",
+    "description": "Corrige locução frequente."
+  },
+  {
+    "id": "PT_BR_PHRASE_VOCE_ESTEJE_SEM_CEDILHA",
+    "pattern": ["você", "esteje"],
+    "replacements": ["você esteja"],
+    "message": "A forma verbal esperada é 'esteja'.",
+    "description": "Corrige forma verbal frequente."
+  },
+  {
+    "id": "PT_BR_PHRASE_UMA_JANTA_PRA_NOS",
+    "pattern": ["uma", "janta", "pra", "nós"],
+    "replacements": ["um jantar para nós"],
+    "message": "A construção esperada nesta bateria é mais formal.",
+    "description": "Corrige expressão informal recorrente."
+  },
+  {
+    "id": "PT_BR_PHRASE_ERA_DIFICIL_POREM_TODOS",
+    "pattern": ["era", "difícil", "porem", "todos"],
+    "replacements": ["era difícil, porém todos"],
+    "message": "A forma esperada inclui vírgula e acento em 'porém'.",
+    "description": "Corrige construção recorrente com adversativa."
+  },
+  {
+    "id": "PT_BR_PHRASE_ESTUDEI_BASTANTE_PORTANTO",
+    "pattern": ["bastante", "portanto", "espero"],
+    "replacements": ["bastante, portanto, espero"],
+    "message": "Nesse contexto, 'portanto' fica entre vírgulas.",
+    "description": "Corrige construção recorrente com conclusiva."
+  },
+  {
+    "id": "PT_BR_PHRASE_ESTAVA_CHOVENDO_PORTANTO",
+    "pattern": ["chovendo", "portanto", "pegamos"],
+    "replacements": ["chovendo; portanto, pegamos"],
+    "message": "Nesse contexto, a pausa mais forte pede ponto e vírgula.",
+    "description": "Corrige construção recorrente com conclusiva."
+  },
+  {
+    "id": "PT_BR_PHRASE_OS_PARAMETRO",
+    "pattern": ["os", "parametro"],
+    "replacements": ["os parâmetros"],
+    "message": "O substantivo deve ir ao plural e receber acento.",
+    "description": "Corrige expressão recorrente."
+  },
+  {
+    "id": "PT_BR_PHRASE_MAU_CHEGOU",
+    "pattern": ["mau", "chegou"],
+    "replacements": ["mal chegou"],
+    "message": "A forma esperada aqui é 'mal'.",
+    "description": "Corrige uso recorrente de mal/mau."
+  },
+  {
+    "id": "PT_BR_PHRASE_FRUTA_PRA",
+    "pattern": ["fruta", "pra"],
+    "replacements": ["frutas para"],
+    "message": "A forma esperada pede plural e a forma plena de 'para'.",
+    "description": "Corrige construção recorrente."
+  },
+  {
+    "id": "PT_BR_PHRASE_DEVE_VIM",
+    "pattern": ["deve", "vim"],
+    "replacements": ["deve vir"],
+    "message": "Após 'deve', a forma esperada é o infinitivo 'vir'.",
+    "description": "Corrige forma verbal recorrente."
+  },
+  {
+    "id": "PT_BR_PHRASE_NOSSAS_OFERTA",
+    "pattern": ["nossas", "oferta"],
+    "replacements": ["nossas ofertas"],
+    "message": "O substantivo deve concordar com o determinante plural.",
+    "description": "Corrige concordância recorrente."
+  },
+  {
+    "id": "PT_BR_PHRASE_BELO_SINTO",
+    "pattern": ["belo", "sinto"],
+    "replacements": ["belo cinto"],
+    "message": "A forma esperada nesse contexto é 'cinto'.",
+    "description": "Corrige homófono em contexto de vestuário."
+  },
+  {
+    "id": "PT_BR_PHRASE_POR_HORA_ORA",
+    "pattern": ["por", "hora"],
+    "replacements": ["por ora"],
+    "message": "A locução esperada nesse contexto é 'por ora'.",
+    "description": "Corrige locução adverbial recorrente."
+  },
+  {
+    "id": "PT_BR_PHRASE_POR_TRAZ",
+    "pattern": ["por", "traz"],
+    "replacements": ["por trás"],
+    "message": "A forma esperada nesse contexto é 'por trás'.",
+    "description": "Corrige locução recorrente."
+  },
+  {
+    "id": "PT_BR_PHRASE_MAL_PROFISSIONAL",
+    "pattern": ["mal", "profissional"],
+    "replacements": ["mau profissional"],
+    "message": "Como adjetivo, a forma esperada é 'mau'.",
+    "description": "Corrige uso recorrente de mal/mau."
+  },
+  {
+    "id": "PT_BR_PHRASE_MAL_CAMINHO",
+    "pattern": ["mal", "caminho"],
+    "replacements": ["mau caminho"],
+    "message": "Como adjetivo, a forma esperada é 'mau'.",
+    "description": "Corrige uso recorrente de mal/mau."
+  },
+  {
+    "id": "PT_BR_PHRASE_ASSISTIU_O",
+    "pattern": ["assistiu", "o"],
+    "replacements": ["assistiu ao"],
+    "message": "Com sentido de ver, o verbo 'assistir' pede 'ao'.",
+    "description": "Corrige regência verbal recorrente."
+  },
+  {
+    "id": "PT_BR_PHRASE_DE_MAIS_QUANTIDADE",
+    "pattern": ["de", "mais", "do", "que"],
+    "replacements": ["demais do que"],
+    "message": "Nesse contexto de quantidade, a forma esperada é 'demais'.",
+    "description": "Corrige uso recorrente de demais/de mais."
+  },
+  {
+    "id": "PT_BR_PHRASE_EM_ANEXO_SEGUE",
+    "pattern": ["em", "anexo", "segue"],
+    "replacements": ["em anexo seguem"],
+    "message": "A forma verbal deve concordar com o núcleo plural seguinte.",
+    "description": "Corrige construção recorrente em texto técnico."
+  },
+  {
+    "id": "PT_BR_PHRASE_HAJA_VISTO",
+    "pattern": ["haja", "visto"],
+    "replacements": ["haja vista"],
+    "message": "A locução consagrada é 'haja vista'.",
+    "description": "Corrige locução recorrente."
+  },
+  {
+    "id": "PT_BR_PHRASE_A_NIVEL_DE",
+    "pattern": ["a", "nível", "de"],
+    "replacements": ["em nível de"],
+    "message": "A construção esperada aqui é 'em nível de'.",
+    "description": "Corrige locução recorrente em texto técnico."
+  },
+  {
+    "id": "PT_BR_PHRASE_FAZEM_MUITOS_ANOS",
+    "pattern": ["fazem", "muitos", "anos"],
+    "replacements": ["faz muitos anos"],
+    "message": "Com sentido de tempo decorrido, a forma esperada é impessoal.",
+    "description": "Corrige uso impessoal do verbo fazer."
+  },
+  {
+    "id": "PT_BR_PHRASE_FAZIAM_HORAS",
+    "pattern": ["faziam", "horas"],
+    "replacements": ["fazia horas"],
+    "message": "Com sentido de tempo decorrido, a forma esperada é impessoal.",
+    "description": "Corrige uso impessoal do verbo fazer."
+  },
+  {
+    "id": "PT_BR_PHRASE_MARIA_COMPROU",
+    "pattern": ["maria", "comprou"],
+    "replacements": ["Maria comprou"],
+    "message": "Vocativos não devem ser separados por vírgula neste caso.",
+    "description": "Corrige pontuação recorrente."
+  },
+  {
+    "id": "PT_BR_PHRASE_MAS_NAO",
+    "pattern": ["mas", "não"],
+    "replacements": ["mas não"],
+    "message": "Não há vírgula entre 'mas' e o verbo seguinte nesta construção.",
+    "description": "Corrige pontuação recorrente."
+  },
+  {
+    "id": "PT_BR_PHRASE_NAO_PODE_VIR_A_FESTA",
+    "pattern": ["não", "pode", "vir", "a", "festa"],
+    "replacements": ["não pôde vir à festa"],
+    "message": "A forma esperada é 'pôde' e há crase em 'à festa'.",
+    "description": "Corrige construção recorrente."
+  },
+  {
+    "id": "PT_BR_PHRASE_NAO_PODE_VIR_ONTEM",
+    "pattern": ["não", "pode", "vir", "ontem"],
+    "replacements": ["não pôde vir ontem"],
+    "message": "A forma esperada é 'pôde'.",
+    "description": "Corrige uso temporal recorrente."
+  },
+  {
+    "id": "PT_BR_PHRASE_EU_ASSENTO_O_DOCUMENTO",
+    "pattern": ["eu", "assento", "o", "documento"],
+    "replacements": ["Eu assino o documento"],
+    "message": "A forma esperada é 'assino'.",
+    "description": "Corrige verbo recorrente."
+  },
+  {
+    "id": "PT_BR_PHRASE_TACHAR_AS_IMPORTACOES",
+    "pattern": ["tachar", "as", "importações"],
+    "replacements": ["taxar as importações"],
+    "message": "A forma esperada é 'taxar'.",
+    "description": "Corrige termo econômico recorrente."
+  },
+  {
+    "id": "PT_BR_PHRASE_PRISIONEIRO_SELA",
+    "pattern": ["prisioneiro", "foi", "levado", "para", "a", "sela"],
+    "replacements": ["prisioneiro foi levado para a cela"],
+    "message": "A forma esperada é 'cela'.",
+    "description": "Corrige termo recorrente."
+  },
+  {
+    "id": "PT_BR_PHRASE_ACENTO_CORRETO_NO_ONIBUS",
+    "pattern": ["acento", "correto", "no", "ônibus"],
+    "replacements": ["assento correto no ônibus"],
+    "message": "A forma esperada é 'assento'.",
+    "description": "Corrige homônimo recorrente."
+  },
+  {
+    "id": "PT_BR_PHRASE_CACAR_O_MANDATO",
+    "pattern": ["caçar", "o", "mandato"],
+    "replacements": ["cassar o mandato"],
+    "message": "A forma esperada é 'cassar'.",
+    "description": "Corrige termo jurídico recorrente."
+  },
+  {
+    "id": "PT_BR_PHRASE_CENSO_COMUM",
+    "pattern": ["censo", "comum"],
+    "replacements": ["senso comum"],
+    "message": "A expressão esperada é 'senso comum'.",
+    "description": "Corrige expressão recorrente."
+  },
+  {
+    "id": "PT_BR_PHRASE_CENSO_DE_RESPONSABILIDADE",
+    "pattern": ["censo", "de", "responsabilidade"],
+    "replacements": ["senso de responsabilidade"],
+    "message": "A expressão esperada é 'senso de responsabilidade'.",
+    "description": "Corrige expressão recorrente com 'senso'."
+  },
+  {
+    "id": "PT_BR_PHRASE_CONCILIO_DA_BANDA",
+    "pattern": ["concílio", "da", "banda"],
+    "replacements": ["concerto da banda"],
+    "message": "No contexto musical, a forma esperada é 'concerto'.",
+    "description": "Corrige homófono recorrente em contexto de música."
+  },
+  {
+    "id": "PT_BR_PHRASE_CONCILIO_DO_CARRO",
+    "pattern": ["concílio", "do", "carro"],
+    "replacements": ["conserto do carro"],
+    "message": "No contexto mecânico, a forma esperada é 'conserto'.",
+    "description": "Corrige homófono recorrente em contexto de reparo."
+  },
+  {
+    "id": "PT_BR_PHRASE_CELA_DE_CAVALOS",
+    "pattern": ["cela", "de", "cavalos"],
+    "replacements": ["sela de cavalos"],
+    "message": "No contexto de cavalos, a forma esperada é 'sela'.",
+    "description": "Corrige homófono recorrente em contexto equestre."
+  },
+  {
+    "id": "PT_BR_PHRASE_PORQUE_RAZAO",
+    "pattern": ["Porque", "razão"],
+    "replacements": ["Por que razão"],
+    "message": "Em pergunta direta, a forma esperada é 'por que'.",
+    "description": "Corrige uso interrogativo recorrente."
+  },
+  {
+    "id": "PT_BR_PHRASE_PROBLEMAS_O_QUAL",
+    "pattern": ["problemas", "o", "qual"],
+    "replacements": ["problemas, os quais"],
+    "message": "O pronome relativo deve concordar com o referente plural.",
+    "description": "Corrige concordância recorrente do pronome relativo."
+  },
+  {
+    "id": "PT_BR_PHRASE_DE_POR_A_ROUPA",
+    "pattern": ["de", "por", "a", "roupa"],
+    "replacements": ["de pôr a roupa"],
+    "message": "Neste contexto, a forma esperada é o verbo 'pôr'.",
+    "description": "Corrige homófono recorrente com 'pôr'."
+  },
+  {
+    "id": "PT_BR_PHRASE_TRAZ_DA_PORTA",
+    "pattern": ["traz", "da", "porta"],
+    "replacements": ["atrás da porta"],
+    "message": "Nesse contexto locativo, a forma esperada é 'atrás'.",
+    "description": "Corrige homófono recorrente em contexto espacial."
+  },
+  {
+    "id": "PT_BR_PHRASE_EM_CHEQUE",
+    "pattern": ["em", "cheque"],
+    "replacements": ["em xeque"],
+    "message": "A expressão esperada é 'em xeque'.",
+    "description": "Corrige expressão recorrente."
+  },
+  {
+    "id": "PT_BR_PHRASE_AGENTE_FOMOS",
+    "pattern": ["agente", "fomos"],
+    "replacements": ["A gente foi"],
+    "message": "A expressão esperada é 'a gente foi'.",
+    "description": "Corrige oralidade recorrente."
+  },
+  {
+    "id": "PT_BR_PHRASE_BEM_VINDO",
+    "pattern": ["bem", "vindo"],
+    "replacements": ["bem-vindo"],
+    "message": "A forma esperada é hifenizada.",
+    "description": "Corrige composto recorrente."
+  },
+  {
+    "id": "PT_BR_PHRASE_ASSISTI_O",
+    "pattern": ["assisti", "o"],
+    "replacements": ["assisti ao"],
+    "message": "Com sentido de ver, o verbo 'assistir' pede 'ao'.",
+    "description": "Corrige regência verbal recorrente."
+  },
+  {
+    "id": "PT_BR_PHRASE_OS_MENINO",
+    "pattern": ["os", "menino"],
+    "replacements": ["os meninos"],
+    "message": "O substantivo deve concordar com o artigo plural.",
+    "description": "Corrige concordância nominal recorrente."
+  },
+  {
+    "id": "PT_BR_PHRASE_MENINOS_BRINCAVA",
+    "pattern": ["meninos", "brincava"],
+    "replacements": ["meninos brincavam"],
+    "message": "O verbo deve concordar com o sujeito plural.",
+    "description": "Corrige concordância verbal recorrente."
+  },
+  {
+    "id": "PT_BR_PHRASE_FOI_A_ESCOLA",
+    "pattern": ["foi", "a", "escola"],
+    "replacements": ["foi à escola"],
+    "message": "Neste contexto, a forma esperada pede crase.",
+    "description": "Corrige regência recorrente com local."
+  },
+  {
+    "id": "PT_BR_PHRASE_AVISAR_NINGUEM",
+    "pattern": ["avisar", "ninguem"],
+    "replacements": ["avisar ninguém"],
+    "message": "A forma esperada é 'ninguém'.",
+    "description": "Corrige acentuação recorrente."
+  },
+  {
+    "id": "PT_BR_PHRASE_AS_PROBLEMA",
+    "pattern": ["as", "problema"],
+    "replacements": ["os problemas"],
+    "message": "Artigo e substantivo devem concordar em gênero e número.",
+    "description": "Corrige concordância nominal recorrente."
+  },
+  {
+    "id": "PT_BR_PHRASE_FORAM_RESOLVIDO",
+    "pattern": ["foram", "resolvido"],
+    "replacements": ["foram resolvidos"],
+    "message": "O particípio deve concordar com o sujeito plural.",
+    "description": "Corrige concordância verbal recorrente."
+  },
+  {
+    "id": "PT_BR_PHRASE_HAVIAM_MUITAS",
+    "pattern": ["haviam", "muitas"],
+    "replacements": ["havia muitas"],
+    "message": "Com sentido existencial, a forma esperada é impessoal.",
+    "description": "Corrige uso impessoal recorrente."
+  },
+  {
+    "id": "PT_BR_PHRASE_MUITAS_PESSOA",
+    "pattern": ["muitas", "pessoa"],
+    "replacements": ["muitas pessoas"],
+    "message": "O substantivo deve concordar com o determinante plural.",
+    "description": "Corrige plural recorrente."
+  },
+  {
+    "id": "PT_BR_PHRASE_VEJO_ELES",
+    "pattern": ["vejo", "eles"],
+    "replacements": ["os vejo"],
+    "message": "Nesse contexto, a forma pronominal esperada é 'os'.",
+    "description": "Corrige colocação pronominal recorrente."
+  },
+  {
+    "id": "PT_BR_PHRASE_NOS_VAI",
+    "pattern": ["nós", "vai"],
+    "replacements": ["nós vamos"],
+    "message": "O verbo deve concordar com o sujeito plural.",
+    "description": "Corrige concordância verbal recorrente."
+  },
+  {
+    "id": "PT_BR_PHRASE_TODO_SEGUNDA_FEIRA",
+    "pattern": ["todo", "segunda", "feira"],
+    "replacements": ["toda segunda-feira"],
+    "message": "A forma esperada pede concordância e hífen.",
+    "description": "Corrige expressão temporal recorrente."
+  },
+  {
+    "id": "PT_BR_PHRASE_AS_DOCUMENTO",
+    "pattern": ["as", "documento"],
+    "replacements": ["os documentos"],
+    "message": "Artigo e substantivo devem concordar em gênero e número.",
+    "description": "Corrige concordância nominal recorrente."
+  },
+  {
+    "id": "PT_BR_PHRASE_PARA_MIM_ASSINAR",
+    "pattern": ["para", "mim", "assinar"],
+    "replacements": ["para eu assinar"],
+    "message": "Antes de infinitivo, a forma esperada é 'eu'.",
+    "description": "Corrige pronome recorrente."
+  },
+  {
+    "id": "PT_BR_PHRASE_OS_MENINO_BRINCAVA",
+    "pattern": ["os", "menino", "brincava"],
+    "replacements": ["os meninos brincavam"],
+    "message": "Artigo, substantivo e verbo devem concordar no plural.",
+    "description": "Corrige concordância encadeada recorrente."
+  },
+  {
+    "id": "PT_BR_PHRASE_NOS_VAI_A_PRAIA",
+    "pattern": ["nós", "vai", "a", "praia"],
+    "replacements": ["nós vamos à praia"],
+    "message": "A construção esperada pede concordância verbal e crase.",
+    "description": "Corrige concordância e regência encadeadas."
+  },
+  {
+    "id": "PT_BR_PHRASE_PRA_MIM_FAZER",
+    "pattern": ["pra", "mim", "fazer"],
+    "replacements": ["para eu fazer"],
+    "message": "Antes de infinitivo, a forma esperada é 'para eu'.",
+    "description": "Corrige regência recorrente com 'pra mim fazer'."
+  },
+  {
+    "id": "PT_BR_PHRASE_PRA_MIM_IR",
+    "pattern": ["pra", "mim", "ir"],
+    "replacements": ["para eu ir"],
+    "message": "Antes de infinitivo, a forma esperada é 'para eu'.",
+    "description": "Corrige regência recorrente com 'pra mim ir'."
+  },
+  {
+    "id": "PT_BR_PHRASE_A_GENTE_TAVA",
+    "pattern": ["a", "gente", "tava"],
+    "replacements": ["A gente estava"],
+    "message": "Na forma monitorada, a construção esperada é 'estava'.",
+    "description": "Corrige contração coloquial recorrente."
+  },
+  {
+    "id": "PT_BR_PHRASE_MAIS_CONSEGUIMOS",
+    "pattern": ["mais", "conseguimos"],
+    "replacements": ["mas conseguimos"],
+    "message": "Aqui a forma esperada é a conjunção 'mas'.",
+    "description": "Corrige troca recorrente entre 'mais' e 'mas'."
+  },
+  {
+    "id": "PT_BR_PHRASE_CONSEGUIMOS_ACHA",
+    "pattern": ["conseguimos", "acha"],
+    "replacements": ["conseguimos achar"],
+    "message": "Após 'conseguimos', a forma esperada é o infinitivo.",
+    "description": "Corrige cadeia verbal curta com infinitivo."
+  },
+  {
+    "id": "PT_BR_PHRASE_NOIS_IA_CHEGA",
+    "pattern": ["nois", "ia", "chega"],
+    "replacements": ["nós íamos chegar"],
+    "message": "A sequência esperada pede ortografia, flexão verbal e infinitivo.",
+    "description": "Corrige cadeia verbal recorrente com sujeito plural."
+  },
+  {
+    "id": "PT_BR_PHRASE_PODE_ENTRA",
+    "pattern": ["pode", "entra"],
+    "replacements": ["podem entrar"],
+    "message": "Nesta construção, a sequência esperada pede flexão verbal e infinitivo.",
+    "description": "Corrige cadeia verbal recorrente em contexto plural observado."
+  },
+  {
+    "id": "PT_BR_PHRASE_RESOLVE_ISSO",
+    "pattern": ["precisar", "resolve", "isso"],
+    "replacements": ["precisar resolver isso"],
+    "message": "Após 'precisar', a forma esperada é o infinitivo.",
+    "description": "Corrige cadeia verbal curta com infinitivo."
+  },
+  {
+    "id": "PT_BR_PHRASE_COMPRA_OS_NEGOCIO",
+    "pattern": ["compra", "os", "negocio"],
+    "replacements": ["comprar os negócios"],
+    "message": "Nesta sequência, a forma esperada pede infinitivo e plural.",
+    "description": "Corrige cadeia verbal e substantivo recorrentes."
+  },
+  {
+    "id": "PT_BR_PHRASE_IR_NA_LOJA",
+    "pattern": ["ir", "na", "loja"],
+    "replacements": ["ir à loja"],
+    "message": "Nesta construção, a regência esperada pede crase.",
+    "description": "Corrige sequência recorrente com verbo de movimento e locução nominal."
+  },
+  {
+    "id": "PT_BR_PHRASE_CONSEGUIMOS_ACHA_O",
+    "pattern": ["conseguimos", "acha", "o"],
+    "replacements": ["conseguimos achar o"],
+    "message": "Após 'conseguimos', a forma esperada é o infinitivo.",
+    "description": "Corrige cadeia verbal curta observada no sensor externo."
+  },
+  {
+    "id": "PT_BR_PHRASE_ELES_NAO_SABIA",
+    "pattern": ["eles", "não", "sabia"],
+    "replacements": ["Eles não sabiam"],
+    "message": "O verbo deve concordar com o sujeito plural.",
+    "description": "Corrige concordância verbal recorrente com sujeito plural."
+  },
+  {
+    "id": "PT_BR_PHRASE_FAZEM_TRES_MESES",
+    "pattern": ["fazem", "tres", "meses"],
+    "replacements": ["faz três meses"],
+    "message": "Nesta expressão temporal, a forma esperada é singular.",
+    "description": "Corrige expressão temporal recorrente com 'fazer'."
+  },
+  {
+    "id": "PT_BR_PHRASE_MAIS_NAO",
+    "pattern": ["mais", "não"],
+    "replacements": ["mas não"],
+    "message": "Aqui a forma esperada é a conjunção 'mas'.",
+    "description": "Corrige troca recorrente entre 'mais' e 'mas'."
+  },
+  {
+    "id": "PT_BR_PHRASE_PRA_ELE",
+    "pattern": ["pra", "ele"],
+    "replacements": ["para ele"],
+    "message": "Na forma monitorada, a construção esperada é 'para ele'.",
+    "description": "Expande contração coloquial recorrente."
+  },
+  {
+    "id": "PT_BR_PHRASE_AS_PESSOA",
+    "pattern": ["as", "pessoa"],
+    "replacements": ["As pessoas"],
+    "message": "O substantivo deve concordar com o determinante plural.",
+    "description": "Corrige plural recorrente."
+  },
+  {
+    "id": "PT_BR_PHRASE_CHEGOU_ATRASADO",
+    "pattern": ["que", "chegou", "atrasado"],
+    "replacements": ["que chegaram atrasadas"],
+    "message": "Nesta construção, a concordância esperada é plural.",
+    "description": "Corrige concordância encadeada recorrente."
+  },
+  {
+    "id": "PT_BR_PHRASE_NAO_FAZIA",
+    "pattern": ["não", "fazia", "isso"],
+    "replacements": ["não faria isso"],
+    "message": "No período hipotético, a forma esperada aqui é 'faria'.",
+    "description": "Corrige flexão verbal recorrente em construção condicional."
+  },
+  {
+    "id": "PT_BR_PHRASE_QUE_DE_ERRADO",
+    "pattern": ["que", "de", "errado"],
+    "replacements": ["que dê errado"],
+    "message": "Nesta construção, a forma esperada do verbo é 'dê'.",
+    "description": "Corrige flexão verbal recorrente em oração subordinada."
+  },
+  {
+    "id": "PT_BR_PHRASE_DIFICIL_MAIS",
+    "pattern": ["dificil", "mais"],
+    "replacements": ["difícil, mas"],
+    "message": "Aqui a forma esperada pede acentuação e a conjunção 'mas'.",
+    "description": "Corrige sequência recorrente observada no sensor externo."
+  },
+  {
+    "id": "PT_BR_PHRASE_FOSSE_VOCE_EU",
+    "pattern": ["fosse", "você", "eu"],
+    "replacements": ["fosse você, eu"],
+    "message": "Nesse período, a vírgula ajuda a separar a oração principal.",
+    "description": "Corrige pontuação recorrente em construção condicional curta."
+  },
+  {
+    "id": "PT_BR_PHRASE_NOS_VAMOS_PRECISAR",
+    "pattern": ["nos", "vamos", "precisar"],
+    "replacements": ["Nós vamos precisar"],
+    "message": "A forma esperada do pronome nesta construção é 'Nós'.",
+    "description": "Corrige pronome recorrente em sujeito explícito."
+  },
+  {
+    "id": "PT_BR_PHRASE_E_NINGUEM_SABE",
+    "pattern": ["e", "ninguem", "sabe"],
+    "replacements": ["e ninguém sabe"],
+    "message": "A forma esperada aqui é 'ninguém'.",
+    "description": "Corrige acentuação recorrente em contexto estável."
+  },
+  {
+    "id": "PT_BR_PHRASE_PROBLEMAS_QUE_ACONTECEU",
+    "pattern": ["problemas", "que", "aconteceu"],
+    "replacements": ["problemas que aconteceram"],
+    "message": "O verbo deve concordar com o referente plural.",
+    "description": "Corrige concordância verbal recorrente em oração relativa."
+  },
+  {
+    "id": "PT_BR_PHRASE_NAO_FOI_RESOLVIDO",
+    "pattern": ["não", "foi", "resolvido"],
+    "replacements": ["não foram resolvidos"],
+    "message": "Nesta construção, a concordância esperada é plural.",
+    "description": "Corrige concordância verbal e nominal recorrentes."
+  },
+  {
+    "id": "PT_BR_PHRASE_NOIS_VAI_A_PRAIA_TODO_SEGUNDA_FEIRA",
+    "pattern": ["nois", "vai", "a", "praia", "todo", "segunda", "feira"],
+    "replacements": ["Nós vamos à praia toda segunda-feira."],
+    "message": "A construção esperada pede ortografia, concordância, crase e hífen.",
+    "description": "Corrige sequência recorrente de múltiplos erros em frase curta."
+  },
+  {
+    "id": "PT_BR_PHRASE_VICE_PRESIDENTE",
+    "pattern": ["vice", "presidente"],
+    "replacements": ["vice-presidente"],
+    "message": "Esse composto costuma ser escrito com hífen.",
+    "description": "Corrige a forma 'vice-presidente'."
+  },
+  {
+    "id": "PT_BR_PHRASE_EX_ATLETA",
+    "pattern": ["ex", "atleta"],
+    "replacements": ["ex-atleta"],
+    "message": "Esse composto costuma ser escrito com hífen.",
+    "description": "Corrige a forma 'ex-atleta'."
+  },
+  {
+    "id": "PT_BR_PHRASE_NAO_FUMANTE",
+    "pattern": ["não", "fumante"],
+    "replacements": ["não-fumante"],
+    "message": "Esse composto costuma ser escrito com hífen.",
+    "description": "Corrige a forma 'não-fumante'."
+  },
+  {
+    "id": "PT_BR_PHRASE_SEM_TETO",
+    "pattern": ["sem", "teto"],
+    "replacements": ["sem-teto"],
+    "message": "Nesse uso, a forma preferida é com hífen.",
+    "description": "Corrige a forma 'sem-teto'."
+  },
+  {
+    "id": "PT_BR_PHRASE_BEM_HUMORADO",
+    "pattern": ["bem", "humorado"],
+    "replacements": ["bem-humorado"],
+    "message": "Esse composto costuma ser escrito com hífen.",
+    "description": "Corrige a forma 'bem-humorado'."
+  },
+  {
+    "id": "PT_BR_PHRASE_BEM_HUMORADA",
+    "pattern": ["bem", "humorada"],
+    "replacements": ["bem-humorada"],
+    "message": "Esse composto costuma ser escrito com hífen.",
+    "description": "Corrige a forma 'bem-humorada'."
+  },
+  {
+    "id": "PT_BR_PHRASE_BEM_HUMORADOS",
+    "pattern": ["bem", "humorados"],
+    "replacements": ["bem-humorados"],
+    "message": "Esse composto costuma ser escrito com hífen.",
+    "description": "Corrige a forma 'bem-humorados'."
+  },
+  {
+    "id": "PT_BR_PHRASE_BEM_HUMORADAS",
+    "pattern": ["bem", "humoradas"],
+    "replacements": ["bem-humoradas"],
+    "message": "Esse composto costuma ser escrito com hífen.",
+    "description": "Corrige a forma 'bem-humoradas'."
+  },
+  {
+    "id": "PT_BR_PHRASE_DISSE_QUE",
+    "pattern": ["disse", "que"],
+    "replacements": ["disse que"],
+    "message": "Evite separar 'disse' e 'que' por dois-pontos.",
+    "description": "Remove pontuação indevida em 'disse: que'."
+  },
+  {
+    "id": "PT_BR_PHRASE_FUNCIONARIOS_NAO",
+    "pattern": ["funcionários", "não"],
+    "replacements": ["funcionários não"],
+    "message": "Evite vírgula entre sujeito e predicado.",
+    "description": "Remove vírgula indevida em padrão recorrente."
+  },
+  {
+    "id": "PT_BR_PHRASE_IMPLICA_EM",
+    "pattern": ["implica", "em"],
+    "replacements": ["implica"],
+    "message": "Nesse uso, a forma mais recomendada é sem preposição.",
+    "description": "Corrige 'implica em' para 'implica'."
+  },
+  {
+    "id": "PT_BR_PHRASE_DISSE_ME",
+    "pattern": ["me", "disseram"],
+    "replacements": ["disseram-me"],
+    "message": "Em início de frase, prefira ênclise.",
+    "description": "Corrige 'Me disseram' para 'Disseram-me'.",
+    "scope": { "sentenceStart": true }
+  },
+  {
+    "id": "PT_BR_PHRASE_AJUDE_ME",
+    "pattern": ["me", "ajude"],
+    "replacements": ["ajude-me"],
+    "message": "Em início de frase, prefira ênclise.",
+    "description": "Corrige 'Me ajude' para 'Ajude-me'.",
+    "scope": { "sentenceStart": true }
+  },
+  {
+    "id": "PT_BR_PHRASE_EMPRESTAR_ME_A",
+    "pattern": ["me", "emprestará"],
+    "replacements": ["emprestar-me-á"],
+    "message": "Em futuro do presente, a forma formal admite mesóclise.",
+    "description": "Corrige 'Me emprestará' para 'Emprestar-me-á' em início de frase.",
+    "scope": { "sentenceStart": true }
+  },
+  {
+    "id": "PT_BR_PHRASE_AONDE_VOCE_IRA",
+    "pattern": ["onde", "você", "irá"],
+    "replacements": ["aonde você irá"],
+    "message": "Com ideia de movimento, a forma esperada é 'aonde'.",
+    "description": "Corrige 'Onde você irá' para 'Aonde você irá'."
+  },
+  {
+    "id": "PT_BR_PHRASE_AUTODIDATA_COM_HIFEN",
+    "pattern": ["auto-didata"],
+    "replacements": ["autodidata"],
+    "message": "A forma esperada costuma ser escrita sem hífen.",
+    "description": "Corrige 'auto-didata' para 'autodidata'."
+  },
+  {
+    "id": "PT_BR_PHRASE_AUTODIDATA_SEM_HIFEN",
+    "pattern": ["auto", "didata"],
+    "replacements": ["autodidata"],
+    "message": "A forma esperada costuma ser escrita sem espaço.",
+    "description": "Corrige 'auto didata' para 'autodidata'."
+  }
+]

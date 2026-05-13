@@ -1,0 +1,18 @@
+{
+  "cache": {
+    "status": "permitido",
+    "tags": ["tecnico"]
+  },
+  "api": {
+    "status": "permitido",
+    "tags": ["tecnico"]
+  },
+  "auto": {
+    "status": "permitido",
+    "tags": ["prefixo"]
+  },
+  "pais": {
+    "status": "permitido",
+    "tags": ["comum"]
+  }
+}

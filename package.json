@@ -1,0 +1,78 @@
+{
+  "name": "corrija-me-pt-br-ts",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Corretor local em pt-BR com backend Node.js e extensao Chrome em TypeScript.",
+  "type": "module",
+  "bin": {
+    "corrija-me-pt-br-server": "build/node-app/backend/server.cjs"
+  },
+  "scripts": {
+    "clean": "rm -rf build/node-app",
+    "build": "node scripts/build-node-app.mjs",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint .",
+    "lint:fix": "eslint . --fix",
+    "data:validate": "node scripts/validate-language-data.mjs",
+    "generate:test-cases": "node scripts/generate-test-cases.mjs",
+    "generate:test-cases:batch": "node scripts/generate-test-cases.mjs --categories ortografia,acentuacao,hifen,pontuacao,localizacao,contexto,homofonos,anuncios,texto_tecnico --count-per-category 12 --difficulty 2",
+    "fill:test-case-targets": "node scripts/fill-test-case-targets.mjs",
+    "split:curated": "node scripts/build-curated-partitions.mjs",
+    "rebalance:proof": "node scripts/rebalance-proof-from-know.mjs",
+    "learn:know-rules": "node scripts/generate-know-learned-rules.mjs",
+    "sync:curated-exact": "node scripts/sync-curated-exact-replacements.mjs",
+    "curate:test-cases": "node scripts/curate-test-cases.mjs",
+    "automate:battery": "node scripts/run-automated-battery.mjs",
+    "improve:continuous": "node scripts/run-continuous-improvement-cycles.mjs",
+    "improve:proof": "node scripts/run-proof-improvement-cycles.mjs",
+    "autopilot:proof": "node scripts/run-autonomous-proof-autopilot.mjs",
+    "build:jandaia:corpus": "node scripts/build-jandaia-specialization-corpus.mjs",
+    "download:jandaia:base": "node scripts/download-jandaia-base.mjs",
+    "setup:jandaia": "node scripts/setup-jandaia-core.mjs",
+    "check:jandaia": "npm run build && node scripts/check-jandaia-readiness.mjs",
+    "benchmark:llm-arbiter": "node scripts/run-llm-arbiter-benchmark.mjs",
+    "benchmark:hybrid": "node scripts/run-hybrid-benchmark.mjs",
+    "benchmark:bravo": "npm run build && node scripts/run-bravo-benchmark.mjs",
+    "start:backend": "node build/node-app/backend/server.cjs",
+    "dev": "npm run build && npm run start:backend",
+    "package:backend": "npm run build && pkg . --targets node18-linux-x64,node18-win-x64 --out-path build/node-app/pkg",
+    "package:portable": "npm run package:backend && node scripts/package-node-releases.mjs",
+    "test": "npm run test:unit && npm run test:integration",
+    "test:unit": "node --experimental-strip-types --test test/unit/**/*.test.ts",
+    "test:integration": "npm run build && node scripts/smoke-test-node-app.mjs && node test/backend-external-regression.mjs",
+    "test:coverage": "c8 --reporter=text --reporter=lcov npm run test:unit",
+    "test:continuous": "node scripts/test-continuous-learning.mjs",
+    "test:backend": "npm run test:integration",
+    "test:external-regression": "npm run build && node test/backend-external-regression.mjs",
+    "test:llm-core": "npm run build && node scripts/smoke-test-llm-core.mjs",
+    "release": "bash ./release.sh",
+    "publish:update": "bash ./scripts/publish-update.sh"
+  },
+  "pkg": {
+    "assets": [
+      "build/node-app/data/*.json",
+      "build/node-app/data/rules/*.json",
+      "build/node-app/data/linguistic/*.json",
+      "build/node-app/data/linguistic/**/*.json",
+      "build/node-app/data/linguistic/**/*.md"
+    ],
+    "outputPath": "build/node-app/pkg"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@types/chrome": "^0.1.38",
+    "@types/node": "^22.15.21",
+    "c8": "^10.1.3",
+    "esbuild": "^0.25.2",
+    "eslint": "^10.1.0",
+    "globals": "^17.4.0",
+    "pkg": "^5.8.1",
+    "typescript": "^5.8.3",
+    "typescript-eslint": "^8.57.2"
+  },
+  "dependencies": {
+    "@google/genai": "^1.48.0",
+    "dotenv": "^17.3.1",
+    "node-fetch": "^3.3.2"
+  }
+}
